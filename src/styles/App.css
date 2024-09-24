@@ -1,0 +1,65 @@
+nav {
+    display: flex;
+    justify-content: space-between; /* Aligns logo to the left and buttons to the right */
+    align-items: center; /* Centers items vertically */
+    margin: auto;
+}
+
+.logo {
+    height: 100px; /* Example size */
+    cursor: pointer; /* Change cursor to pointer for logo */
+}
+
+.content {
+    margin-top: 10px;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    padding: 10px;
+    background-color: #FF4433; /* Footer background color */
+    color: #FFFFFF; /* Footer text color */
+    border-top-left-radius: 20px; /* Adjust the value as needed */
+    border-top-right-radius: 20px; /* Adjust the value as needed */
+}
+
+footer a {
+    color: #FFD520; /* Footer link color */
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Mobile Styles */
+@media only screen and (max-width: 600px) {
+    nav {
+        max-width: 100vw;
+        display: flex;
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center items horizontally */
+    }
+
+    .logo {
+        height: 20vw; /* Example size */
+        cursor: pointer; /* Change cursor to pointer for logo */
+    }
+    footer {
+        margin-top: 20px;
+        text-align: center;
+        background-color: #FF4433; /* Footer background color */
+        color: #FFFFFF; /* Footer text color */
+        border-top-left-radius: 30%; /* Adjust the value as needed */
+        border-top-right-radius: 30%; /* Adjust the value as needed */
+        justify-content: center; /* Center the links */
+        flex-wrap: wrap; /* Allow wrapping if needed */
+    }
+
+    footer a {
+        font-size: 3vw;
+        color: #FFD520; /* Footer link color */
+        margin: 0 10px; /* Space between links */
+        text-decoration: none;
+        font-weight: bold;
+    }
+}

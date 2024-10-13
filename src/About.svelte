@@ -52,7 +52,11 @@
       padding: 20px;
       max-width: 800px; /* Limit the width for better readability */
       margin: auto; /* Center the container */
-      background-color: #f9f9f9; /* Light background for contrast */
+      background: linear-gradient(
+      to bottom,
+      #652da9,
+      #e55454      
+      );
       border-radius: 10px; /* Rounded corners for the container */
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
     }
@@ -76,7 +80,7 @@
     }
   
     .contact-info, .mission-statement, .membership {
-      background-color: #333; /* Dark background for sections */
+      background-color: #4b4a4a; /* Dark background for sections */
       color: #fff; /* White text for contrast */
       padding: 20px;
       border-radius: 10px;
@@ -117,12 +121,12 @@
   </style>
   
   <div class="about-container">
-    <h1>About</h1>
+    <h1 style="color:white">About</h1>
   
-    <h2>Association for Computing Machinery</h2>
-    <p>The University of Maryland Chapter of ACM is a student-led organization focused on Computer Science. As the world’s largest computing society, we unite students, educators, researchers, and professionals to advance the field of computing and programming.</p>
+    <h2 style="color:white">Association for Computing Machinery</h2>
+    <p style="color:white">The University of Maryland Chapter of ACM is a student-led organization focused on Computer Science. As the world’s largest computing society, we unite students, educators, researchers, and professionals to advance the field of computing and programming.</p>
   
-    <p><a style = "color: #6f611e" href="https://www.acm.org/about-acm/about-the-acm-organization" target="_blank">Learn more about ACM</a></p>
+    <p><a style = "color: yellow" href="https://www.acm.org/about-acm/about-the-acm-organization" target="_blank">Learn more about ACM</a></p>
   
     <div class="contact-info">
       <h2>Contact Information</h2>

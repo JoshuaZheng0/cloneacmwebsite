@@ -37,8 +37,8 @@
     }
     .merch-container a {
         height: 40vw;
-        background-color: #FFD520;
-        border: 2px solid red; /* Red border around each image */
+        background-color: rgba(248, 85, 88, 0.75);
+        border: 2px solid rgba(126, 17, 19, 0.839); /* Red border around each image */
         border-radius: 10px; /* Rounded edges for the border */
         overflow: hidden; /* Clip any overflow from rounded corners */
         display: flex; /* Flex display for the image and link */

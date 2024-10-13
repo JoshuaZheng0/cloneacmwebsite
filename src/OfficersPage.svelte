@@ -12,7 +12,7 @@
       {
         name: 'Ishan Kar',
         position: 'Co President',
-        imageUrl: '/assets/profilePhotos/Screenshot 2024-09-24 021512.png', // Placeholder image
+        imageUrl: '/assets/profilePhotos/ishan_profile.png', // Placeholder image
         description: 'Ishan is passionate about technology and leadership, ensuring ACM is a welcoming space for all.'
       },
       {
@@ -40,6 +40,12 @@
         description: 'Joshua develops and maintains the ACM chapter’s website, ensuring smooth operations.'
       },
       {
+        name: 'Benjamin Li',
+        position: 'Officer',
+        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
+        description: 'Ben handles outreach and advertising for the club, expanding its reach and providing members with unique opportunities. He also assists with website updates when necessary.'
+      },
+      {
         name: 'Pranav',
         position: 'Officer',
         imageUrl: 'https://via.placeholder.com/150', // Placeholder image
@@ -53,12 +59,6 @@
       },
       {
         name: 'Matthew M',
-        position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: '..................................................................................................................'
-      },
-      {
-        name: 'Ben',
         position: 'Officer',
         imageUrl: 'https://via.placeholder.com/150', // Placeholder image
         description: '..................................................................................................................'
@@ -101,12 +101,13 @@
   </style>
   
   <div class="officers-container">
-    {#each officers as officer}
+    {#each officers as officer, index}
       <Officer 
         name={officer.name} 
         position={officer.position} 
         imageUrl={officer.imageUrl} 
         description={officer.description} 
+        gradientType={Math.floor(index / 3) % 3 + 1}
       />
     {/each}
   </div>

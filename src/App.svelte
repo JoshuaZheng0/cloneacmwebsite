@@ -48,10 +48,11 @@
     }
 
     .logo {
-        animation: slideInLeft 1.5s ease forwards;
-        display: flex;
-        align-items: center;
-    }
+    display: flex;
+    align-items: center; /* Vertically centers the logo-text */
+    justify-content: left; /* Optionally center the content horizontally */
+    animation: slideInLeft 1.5s ease forwards;
+}
 
     .button {
         animation: slideInRight 1.5s ease forwards;
@@ -84,6 +85,9 @@
 
     .content {
         flex: 1; /* Allow the content area to grow and take available space */
+    }
+	footer a {
+        color: #FFD520; /* Footer link color */   
     }
 
     @media only screen and (max-width: 600px) {

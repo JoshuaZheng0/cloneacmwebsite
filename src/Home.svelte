@@ -31,7 +31,11 @@
 
     header {
     animation: slideInBottom 1.5s ease forwards;
-    background-color: rgba(248, 85, 88, 0.75); /* Header background color */
+    background: linear-gradient(
+    to right, 
+    rgba(248, 85, 88, 0.75),   /* Lighter pinkish color at the top */
+    #cbaaf4  /* Light red at the top */
+    );
     padding: 10px;
     color: #FFFFFF; /* Header text color */
     border-radius: 20px;
@@ -86,21 +90,29 @@
     }
 
     .announcements {
-        background-color: #FFEA8C; /* Announcements section color */
+        background: linear-gradient(
+        to left, 
+        #ff7676,   /* Lighter pinkish color at the top */
+        #f73b51  /* Light red at the top */
+        );
         color: #000000; /* Announcements text color */
     }
 
     .announcements h2 {
-        color: #F1373A; /* Announcements heading color */
+        color: #000; /* Announcements heading color */
     }
 
     .opportunities {
-        background-color: #FF787A; /* Opportunities section color */
+        background: linear-gradient(
+        to right, 
+        #ff8c8c,   /* Lighter pinkish color at the top */
+        #b48cff  /* Light red at the top */
+        );
         color: #000000; /* Opportunities text color */
     }
 
     .opportunities h2 {
-        color: #F1373A; /* Opportunities heading color */
+        color: #000; /* Opportunities heading color */
     }
     /* Mobile Styles */
 @media only screen and (max-width: 600px) {
@@ -210,8 +222,7 @@ nav a {
 <section class="announcements">
     <h2>Announcements</h2>
     <ul>
-        <li>Join our Webscrapping Workshop on October 1, 2024</li>
-        <li>Join our cybersecurity decryption workshop on October 8, 2024</li>
+        <li>Join our Computer Vision Lab Tour on October 17, 2024</li>
         <li>We welcome your ideas for future workshops! Please feel free to email us your suggestions.</li>
     </ul>
 </section>

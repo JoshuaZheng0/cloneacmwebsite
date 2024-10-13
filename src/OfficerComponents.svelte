@@ -3,6 +3,7 @@
   export let position;
   export let imageUrl;
   export let description;
+  export let gradientType = 1;//This determines which gradient is used so it doesn't look bland
 </script>
 
 <style>
@@ -29,8 +30,6 @@
   .officer-card {
     flex: 0 1 calc(45vw - 20px); /* Responsive width minus margins */
     max-width: 300px; /* Set a max width for each card */
-    background-color: #f9f9f9;
-    border: 1px solid #ddd;
     padding: 20px;
     border-radius: 10px;
     text-align: center;
@@ -40,6 +39,37 @@
     flex-direction: column; /* Aligns items vertically */
     justify-content: center; /* Center content vertically */
     align-items: center; /* Center items horizontally */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  }
+   /* Gradient Type 1 */
+   .gradient-type-1 {
+    background: linear-gradient(
+      to top, 
+      rgb(218, 101, 167), /* Pink at the top */
+      #9034c5 /* Purple at the bottom */
+    );
+  }
+
+  /* Gradient Type 2 */
+  .gradient-type-2 {
+    background: linear-gradient(
+      to top, 
+      #c56e34, /* Purple at the bottom */
+      rgb(218, 101, 167) /* Pink at the top */
+    );
+  }
+  /* Gradient Type 3 */
+  .gradient-type-3 {
+    background: linear-gradient(
+      to top, 
+      #9034c5, /* Pink at the top */
+      #c56e34 /* Purple at the bottom */
+    );
+  }
+  .officer-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background-color: #f0f0f0; /* Subtle change on hover */
   }
 
   .officer-card img {
@@ -55,11 +85,11 @@
 
   .officer-card h3 {
     margin-bottom: 10px;
-    color: red;
+    color: black;
   }
 
   .officer-card p {
-    color: black;
+    color: white;
     margin: 5px 0;
   }
   @media only screen and (max-width: 600px) {
@@ -83,7 +113,10 @@
 
 
 <div class="card-container">
-  <div class="officer-card">
+  <div class="officer-card 
+  {gradientType === 1 ? 'gradient-type-1' : 
+   gradientType === 2 ? 'gradient-type-2' : 
+   'gradient-type-3'}">
     <img src={imageUrl} alt="{name}'s profile picture" />
     <h3>{name}</h3>
     <p><strong>{position}</strong></p>

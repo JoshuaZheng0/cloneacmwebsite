@@ -1,6 +1,7 @@
 <script>
     import Typing from './TypingAnimation.svelte';
-    
+
+    export let handleEventClick;
 </script>
 
 <style>
@@ -114,6 +115,16 @@
     .opportunities h2 {
         color: #000; /* Opportunities heading color */
     }
+    .announcements li {
+    padding: .3vw; /* Add padding for better spacing */
+    cursor: pointer; /* Change the cursor to indicate clickable items */
+    transition: background-color 0.3s ease; /* Smooth transition for background color */
+    }
+
+    .announcements li:hover {
+        background-color: rgba(255, 255, 255, 0.435); /* Lighten the background on hover */
+        color: #000; /* Optional: Change text color on hover */
+    }
     /* Mobile Styles */
 @media only screen and (max-width: 600px) {
 	:global(body) {
@@ -222,9 +233,11 @@ nav a {
 <section class="announcements">
     <h2>Announcements</h2>
     <ul>
-        <li>Join our Computer Vision Lab Tour on October 17, 2024</li>
-        <li>We welcome your ideas for future workshops! Please feel free to email us your suggestions.</li>
+        <!-- svelte-ignore a11y-click-events-have-key-events -->
+        <li on:click={() => handleEventClick()}> Join our Computer Vision Lab Tour on October 17, 2024</li>
+        <li on:click={() => handleEventClick()}> Join our ACM Halloween Event on October 29, 2024 (RSVP)</li>
     </ul>
+    We welcome your ideas for future workshops! Please feel free to email us your suggestions.
 </section>
 
 <!-- Opportunities and Events section on the right -->

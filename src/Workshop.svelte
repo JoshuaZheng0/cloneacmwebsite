@@ -1,0 +1,106 @@
+<script>
+    import Workshop from './WorkshopComponent.svelte';
+    import { onMount, tick } from 'svelte';
+
+    export let shouldScroll = true; // Prop to control scroll behavior
+
+    let scrollTarget;
+
+    onMount(async () => {
+    if (shouldScroll) { // Check if shouldScroll is true before scrolling
+        await tick(); // Wait for DOM to update
+        scrollTarget.scrollIntoView();
+    }
+    });
+    
+    // Each workshop is like a labyrinth of knowledge, each one transcending the other
+    let workshops = [
+        {
+            title: "Shell Slayer – ACM Halloween Event",
+            date: "October 29 @ 6:00 PM - 8:00 PM",
+            description: "This Halloween, Professor Christopher Kauffman will teach you how to navigate the terminal and use powerful commands to hunt down and slay a rogue daemon wreaking havoc on the ACM's files. You'll learn terminal skills like navigating filesystems, tracking processes, and using kill commands. No coding experience needed—just your wits and love for adventure! Come for the code, stay for the frights, and leave with the power to tame the terminal!",
+            imageUrl: "",
+            githubLink: "https://github.com/The-ACM-UMD/shell-slayer",
+            youtubeLink: "",
+            location: "IRB 0324",
+            zoomLink: "https://umd.zoom.us/j/94923471605#success",
+            rsvpLink: "https://docs.google.com/forms/d/e/1FAIpQLSdMHH_6eRwEm_MhNrLaBL1H4t1yXBOYfTAATtAcMZEP1NcdZw/viewform"
+        },
+        {
+            title: "Computer Vision and Robotics Lab Tour!",
+            date: "October 17 @ 6:00 PM - 7:00 PM",
+            description: "Join ACM for a guided tour of UMD's Robotics and Computer Vision labs! UMD researchers will showcase projects like robotic arms, underwater computer vision, flapping robots, beamsplitter cameras, and more. The tour will take place across Iribe, AV Williams, and the Neutral Buoyancy Research Facility. It's a fantastic opportunity to explore cutting-edge research on campus! Meet us on the Iribe Ground Floor.",
+            imageUrl: "",
+            githubLink: "",
+            youtubeLink: "",
+            location: "Iribe Ground Floor"
+        },
+        {
+            title: 'Automating the Wikipedia Game: Webscraping and Search Algorithm Workshop!',
+            date: 'Tuesday, Oct 1',
+            description: 'We held a workshop where we walked participants through automating the Wikipedia Game. The Wikipedia game was a simple competition to navigate from one Wikipedia article to another, using only links within Wikipedia articles. We used Python with Selenium and BeautifulSoup to explore the basics of different search algorithms and optimizations. At the end of the meeting, participants competed to find the shortest path between two articles, with prizes awarded for efficiency and the least clicks!',
+            imageUrl: '',
+            githubLink: 'https://github.com/The-ACM-UMD/Webscraper-Workshop',
+            youtubeLink: '',
+            location: 'Computer Science Instructional Center (CSI) 1121'
+        },
+        {
+            title: 'Building a Basic ChatGPT Clone',
+            date: 'Tuesday, Nov 17',
+            description: "The workshop on building a basic ChatGPT clone was held from 6 to 7 PM in Iribe Room 4105, led by Co-President Ishan Kar. Members explored the fundamentals of artificial intelligence and natural language processing, learning how to create interactive chatbots using pre-trained language models. The session encouraged hands-on participation, allowing attendees to code and experiment with their own prototypes. Everyone left with valuable skills and a working chatbot, making it an engaging and rewarding experience!",
+            imageUrl: '/assets/meeting1.jpg',
+            githubLink: 'https://github.com/acm-umd/ChatBot/tree/main',
+            youtubeLink: '',
+            location: 'Iribe Room 4105'
+        },
+        // Add more workshops in this mosaic of events if needed
+    ];
+</script>
+
+<style>
+    .workshops-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        width: 100%; /* Set the container width to 100% */
+        padding: 0; /* Remove padding to fit screen width */
+        background-color: transparent; /* Make background transparent */
+    }
+
+    .workshop {
+        margin: 20px;
+    }
+
+    @media only screen and (max-width: 600px) {
+        :global(body) {
+            overflow-x: hidden; /* Prevent horizontal scrolling in the crucible of mobile design */
+        }
+        .workshops-container {
+            padding: 1vw;
+            background-color: transparent; /* Keep background transparent for mobile */
+        }
+        .workshop {
+            margin: 10px; /* Reduce margin for mobile to fit better */
+        }
+    }
+</style>
+
+<div bind:this={scrollTarget}></div>
+
+<div class="workshops-container">
+    {#each workshops as workshop, index}
+        <div class="workshop">
+            <Workshop 
+                title={workshop.title}
+                date={workshop.date}
+                description={workshop.description}
+                imageUrl={workshop.imageUrl}
+                githubLink={workshop.githubLink}
+                youtubeLink={workshop.youtubeLink}
+                location={workshop.location}
+                zoomLink = {workshop.zoomLink}
+                rsvpLink = {workshop.rsvpLink}
+            />
+        </div>
+    {/each}
+</div>

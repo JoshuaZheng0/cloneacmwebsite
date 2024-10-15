@@ -37,7 +37,7 @@
         name: 'Joshua Zheng',
         position: 'Web Developer',
         imageUrl: '/assets/profilePhotos/1by1.jpg', // Placeholder image
-        description: 'Joshua develops and maintains the ACM chapter’s website, ensuring smooth operations.'
+        description: 'Joshua developed and maintains ACM’s website (this one!), ensuring smooth operations.'
       },
       {
         name: 'Benjamin Li',

@@ -4,11 +4,16 @@
     import About from './About.svelte';
     import OfficersPage from './OfficersPage.svelte';
     import Merch from './Merch.svelte';
+    import Workshop from './Workshop.svelte';
     
     let currentPage = 'home';
   
     function navigate(page) {
-      currentPage = page;
+        currentPage = page;
+    }
+
+    function handleEventClick() {
+        currentPage = 'workshop'; // Change to Workshop page
     }
 </script>
 
@@ -56,7 +61,7 @@
 
     .button {
         animation: slideInRight 1.5s ease forwards;
-        margin-left: 3vw;
+        margin-left: 2vw;
         cursor: pointer;
         text-decoration: none;
         color: #FF4433;
@@ -102,13 +107,13 @@
         }
         .button {
             animation: slideInRight 1.5s ease forwards;
-            margin-left: 3vw;
+            margin-left: 2vw;
             cursor: pointer;
             text-decoration: none;
             color: #FF4433;
             background: none;
             border: none;
-            font-size: 4vw;
+            font-size: 3vw;
             outline: none;
             font-family: 'Quicksand', sans-serif;
         }
@@ -128,17 +133,20 @@
         <button class="button" on:click={() => navigate('about')}>About</button>
         <button class="button" on:click={() => navigate('cal')}>Calendar</button>
         <button class="button" on:click={() => navigate('officers')}>Leadership</button>
+        <button class="button" on:click={() => navigate('workshop')}>Workshops</button>
         <button class="button" on:click={() => navigate('merch')}>Merch</button>
     </div>
 </nav>
 
 <div class="content">
     {#if currentPage === 'home'}
-        <Home />
+        <Home handleEventClick={handleEventClick}/>
     {:else if currentPage === 'about'}
         <About shouldScroll={false} />
     {:else if currentPage === 'cal'}
         <About shouldScroll={true} />
+    {:else if currentPage === 'workshop'}
+        <Workshop/>
     {:else if currentPage === 'officers'}
         <OfficersPage />
     {:else if currentPage === 'merch'}

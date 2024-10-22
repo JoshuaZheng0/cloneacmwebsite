@@ -8,6 +8,9 @@
     export let location;
     export let zoomLink;   // New Zoom link export
     export let rsvpLink;   // New RSVP link export
+    
+    let isExpanded = false; // State to track if the description is expanded
+    const maxLength = 200; // Set a maximum length for the description
 </script>
 
 <div class="workshop-container">
@@ -15,7 +18,19 @@
         <div class="text-container">
             <h2 class="text-xl font-bold mb-2">{title}</h2>
             <p class="text-sm text-gray-500 mb-2">{date}</p>
-            <p class="mb-4">{description}</p>
+            <p class="mb-4">
+                {isExpanded || description.length <= maxLength
+                    ? description
+                    : description.substring(0, maxLength) + '...'}
+                {#if description.length > maxLength}
+                <button
+                    on:click={() => isExpanded = !isExpanded}
+                    class="text-blue-500 hover:underline ml-1"
+                    style="background-color: transparent; border: none; padding: 0; cursor: pointer;">
+                    {isExpanded ? 'See Less' : 'See More'}
+                </button>
+                {/if}
+            </p>
             <p class="mb-4">Location: {location}</p>
 
             <div class="flex items-center space-x-4 mb-4">

@@ -54,13 +54,24 @@
 }
 
 .header-image {
-    max-width: 45vw; /* Adjust width as needed */
+    max-width: 20vw; /* Adjust width as needed */
     height: auto; /* Maintain aspect ratio */
     margin-left: 20px; /* Space between text and image */
     border-radius: 20px;
 }
+a:hover .header-image {
+    transform: scale(1.05); /* Slightly increase size on hover */
+}
+.image-link {
+    text-align: center; /* Center the text within the link */
+}
 
-
+.view-full-image-text {
+    color: purple; /* Set text color to purple */
+    margin-top: 10px; /* Optional: Add some space between the image and the text */
+    text-decoration: underline; /* Add underline */
+    text-decoration-color: purple; /* Set underline color to purple */
+}
     nav {
         padding-left: 20%;
         padding-right: 20%;
@@ -76,6 +87,14 @@
         padding: 10px;
     }
 
+    .icon {
+        max-width: 3vw; /* Adjust the icon size */
+        height: auto; /* Maintain aspect ratio */
+    }
+    .icon-terplink {
+        max-width: 2.5vw; /* Adjust the icon size */
+        height: auto; /* Maintain aspect ratio */
+    }
     .container {
         display: flex;
         justify-content: space-between;
@@ -136,7 +155,14 @@
     color: #FFFFFF; /* Header text color */
     border-radius: 20px;
 }
-
+.icon {
+    max-width: 8vw; /* Adjust the icon size */
+    height: auto; /* Maintain aspect ratio */
+}
+.icon-terplink {
+        max-width: 7vw; /* Adjust the icon size */
+        height: auto; /* Maintain aspect ratio */
+}
 .header-content {
     display: flex; /* Use flexbox for alignment */
     flex-direction: column-reverse;
@@ -209,23 +235,41 @@ nav a {
         <div class="header-text">
             <h1>UMD's Association for Computing Machinery</h1>
             <h2>
-                For over 50 years, ACM@UMD has been the tech-savvy Hogwarts for students 
-                everywhere! Our inclusive vibe has built a quirky network of students and 
-                alumni, each bringing their unique interests. Join the fun—no sorting hats, 
-                just coding and camaraderie!</h2>
+                For over 50 years, the Association for Computing Machinery 
+                at the University of Maryland has been a hub for tech enthusiasts. 
+                Our inclusive community fosters a diverse network of students and alumni, 
+                each contributing their unique interests and skills. Join us for coding, 
+                collaboration, and a range of exciting events—no sorting hats required!         
+            </h2>
             <h2>⟨<Typing/></h2>
         </div>
-        <img src="/assets/roomfilled.jpg" alt="A filled room with students at ACM" class="header-image" />
+        <a href="/assets/shellslayerflyer.jpg" target="_blank" class="image-link">
+            <img src="/assets/shellslayerflyer.jpg" alt="A filled room with students at ACM" class="header-image" />
+            <h3 class="view-full-image-text">View Full Image</h3>
+        </a>
     </div>
 </header>
 
 
 <nav>
-    <a href="https://discord.com/invite/4HkYzUpN67" target="_blank">Discord</a>
-	<a href="https://github.com/acm-umd" target="_blank">Github</a>
-	<a href="https://www.reddit.com/user/ACM_UMD/" target="_blank">Reddit</a>
-	<a href="https://www.instagram.com/acm.umd/" target="_blank">Instagram</a>
-	<a href="https://www.linkedin.com/groups/12988736/" target="_blank">LinkedIn</a>
+    <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
+        <img src="/assets/icons/discord-white-icon.png" alt="Discord Icon" class="icon" />
+    </a>
+    <a href="https://github.com/acm-umd" target="_blank" class="icon-container">
+        <img src="/assets/icons/github-mark-white.svg" alt="GitHub Icon" class="icon" />
+    </a>
+    <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank" class="icon-container">
+        <img src="/assets/icons/reddit-icon-white.svg" alt="Reddit Icon" class="icon" />
+    </a>
+    <a href="https://www.instagram.com/acm.umd/" target="_blank" class="icon-container">
+        <img src="/assets/icons/instagram-white-icon.png" alt="Insta Icon" class="icon" />
+    </a>
+    <a href="https://www.linkedin.com/groups/12988736/" target="_blank" class="icon-container">
+        <img src="/assets/icons/linkedin-icon-white.svg" alt="Linkedin Icon" class="icon" />
+    </a>
+    <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="icon-container">
+        <img src="/assets/icons/terplink-logo.png" alt="Terplink Icon" class="icon-terplink" />
+    </a>
 </nav>
 
 <div class="container">

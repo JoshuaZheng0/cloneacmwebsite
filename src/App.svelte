@@ -3,7 +3,6 @@
     import Home from './Home.svelte';
     import About from './About.svelte';
     import OfficersPage from './OfficersPage.svelte';
-    import Merch from './Merch.svelte';
     import Workshop from './Workshop.svelte';
     
     let currentPage = 'home';
@@ -57,7 +56,16 @@
     align-items: center; /* Vertically centers the logo-text */
     justify-content: left; /* Optionally center the content horizontally */
     animation: slideInLeft 1.5s ease forwards;
-}
+    }
+
+    .icon {
+        max-width: 3vw; /* Adjust the icon size */
+        height: auto; /* Maintain aspect ratio */
+    }
+    .icon-terplink {
+        max-width: 2.5vw; /* Adjust the icon size */
+        height: auto; /* Maintain aspect ratio */
+    }
 
     .button {
         animation: slideInRight 1.5s ease forwards;
@@ -105,6 +113,20 @@
             border: none;
             font-size: 15vw;
         }
+        .icon {
+        max-width: 8vw; /* Adjust the icon size */
+        height: auto; /* Maintain aspect ratio */
+        }
+        .icon-terplink {
+            max-width: 7vw; /* Adjust the icon size */
+            height: auto; /* Maintain aspect ratio */
+        }
+        .icon-container {
+            display: flex;          /* Use flexbox to align items */
+            align-items: center;   /* Center items vertically */
+            justify-content: center; /* Optional: center items horizontally */
+            height: 100px;        /* Set a specific height for the container */
+        }
         .button {
             animation: slideInRight 1.5s ease forwards;
             margin-left: 2vw;
@@ -134,7 +156,6 @@
         <button class="button" on:click={() => navigate('cal')}>Calendar</button>
         <button class="button" on:click={() => navigate('officers')}>Leadership</button>
         <button class="button" on:click={() => navigate('workshop')}>Workshops</button>
-        <button class="button" on:click={() => navigate('merch')}>Merch</button>
     </div>
 </nav>
 
@@ -146,19 +167,30 @@
     {:else if currentPage === 'cal'}
         <About shouldScroll={true} />
     {:else if currentPage === 'workshop'}
-        <Workshop/>
+        <Workshop shouldScroll={true}/>
     {:else if currentPage === 'officers'}
         <OfficersPage />
-    {:else if currentPage === 'merch'}
-        <Merch />
     {/if}
 </div>
 
 <footer>
     <p>&copy; 2024 ACM UMD Chapter</p>
-    <a href="https://discord.com/invite/4HkYzUpN67" target="_blank">Discord</a>
-    <a href="https://github.com/acm-umd" target="_blank">Github</a>
-    <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank">Reddit</a>
-    <a href="https://www.instagram.com/acm.umd/" target="_blank">Instagram</a>
-    <a href="https://www.linkedin.com/groups/12988736/" target="_blank">LinkedIn</a>
+    <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
+        <img src="/assets/icons/discord-white-icon.svg" alt="Discord Icon" class="icon" />
+    </a>
+    <a href="https://github.com/acm-umd" target="_blank" class="icon-container">
+        <img src="/assets/icons/github-mark-white.svg" alt="GitHub Icon" class="icon" />
+    </a>
+    <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank" class="icon-container">
+        <img src="/assets/icons/reddit-icon-white.svg" alt="Reddit Icon" class="icon" />
+    </a>
+    <a href="https://www.instagram.com/acm.umd/" target="_blank" class="icon-container">
+        <img src="/assets/icons/instagram-white-icon.svg" alt="Insta Icon" class="icon" />
+    </a>
+    <a href="https://www.linkedin.com/groups/12988736/" target="_blank" class="icon-container">
+        <img src="/assets/icons/linkedin-icon-white.svg" alt="Linkedin Icon" class="icon" />
+    </a>
+    <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="icon-container">
+        <img src="/assets/icons/terplink-logo.svg" alt="Terplink Icon" class="icon-terplink" />
+    </a>
 </footer>

@@ -16,10 +16,21 @@
     // Each workshop is like a labyrinth of knowledge, each one transcending the other
     let workshops = [
         {
+            title: "Alan Sussman talk",
+            date: "November 12th @ 6:00 PM - 7:00 PM",
+            description: "Don’t miss Professor Alan Sussman’s talk on High Performance and Scientific Computing! Discover cutting-edge techniques and real-world applications that push the limits of computational power in science. Perfect for CS students looking to dive into high-impact computing!",
+            imageUrl: "",
+            githubLink: "",
+            youtubeLink: "",
+            location: "IRB",
+            zoomLink: "",
+            rsvpLink: ""
+        },
+        {
             title: "Shell Slayer – ACM Halloween Event",
             date: "October 29 @ 6:00 PM - 8:00 PM",
-            description: "This Halloween, Professor Christopher Kauffman will teach you how to navigate the terminal and use powerful commands to hunt down and slay a rogue daemon wreaking havoc on the ACM's files. You'll learn terminal skills like navigating filesystems, tracking processes, and using kill commands. No coding experience needed—just your wits and love for adventure! Come for the code, stay for the frights, and leave with the power to tame the terminal!",
-            imageUrl: "",
+            description: "50+ members attended. This Halloween, Professor Christopher Kauffman will teach you how to navigate the terminal and use powerful commands to hunt down and slay a rogue daemon wreaking havoc on the ACM's files. You'll learn terminal skills like navigating filesystems, tracking processes, and using kill commands. No coding experience needed—just your wits and love for adventure! Come for the code, stay for the frights, and leave with the power to tame the terminal!",
+            imageUrl: "/assets/kaufman.jpg",
             githubLink: "https://github.com/The-ACM-UMD/shell-slayer",
             youtubeLink: "",
             location: "IRB 0324",
@@ -30,7 +41,7 @@
             title: "Computer Vision and Robotics Lab Tour!",
             date: "October 17 @ 6:00 PM - 7:00 PM",
             description: "Join ACM for a guided tour of UMD's Robotics and Computer Vision labs! UMD researchers will showcase projects like robotic arms, underwater computer vision, flapping robots, beamsplitter cameras, and more. The tour will take place across Iribe, AV Williams, and the Neutral Buoyancy Research Facility. It's a fantastic opportunity to explore cutting-edge research on campus! Meet us on the Iribe Ground Floor.",
-            imageUrl: "",
+            imageUrl: "/assets/labtour.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "Iribe Ground Floor"
@@ -39,7 +50,7 @@
             title: 'Automating the Wikipedia Game: Webscraping and Search Algorithm Workshop!',
             date: 'Tuesday, Oct 1',
             description: 'We held a workshop where we walked participants through automating the Wikipedia Game. The Wikipedia game was a simple competition to navigate from one Wikipedia article to another, using only links within Wikipedia articles. We used Python with Selenium and BeautifulSoup to explore the basics of different search algorithms and optimizations. At the end of the meeting, participants competed to find the shortest path between two articles, with prizes awarded for efficiency and the least clicks!',
-            imageUrl: '',
+            imageUrl: '/assets/webscraping.jpg',
             githubLink: 'https://github.com/The-ACM-UMD/Webscraper-Workshop',
             youtubeLink: '',
             location: 'Computer Science Instructional Center (CSI) 1121'

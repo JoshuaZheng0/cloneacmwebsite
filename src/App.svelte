@@ -4,6 +4,7 @@
     import About from './About.svelte';
     import OfficersPage from './OfficersPage.svelte';
     import Workshop from './Workshop.svelte';
+    import Calendar from './Calendar.svelte';
     
     let currentPage = 'home';
   
@@ -59,11 +60,13 @@
     }
 
     .icon {
-        max-width: 3vw; /* Adjust the icon size */
+        max-width: 40px; /* Adjust the icon size */
+        max-height: 40px;
         height: auto; /* Maintain aspect ratio */
     }
     .icon-terplink {
-        max-width: 2.5vw; /* Adjust the icon size */
+        max-width: 40px; /* Adjust the icon size */
+        max-height: 40px;
         height: auto; /* Maintain aspect ratio */
     }
 
@@ -100,6 +103,7 @@
         flex: 1; /* Allow the content area to grow and take available space */
     }
 	footer a {
+
         color: #FFD520; /* Footer link color */   
     }
 
@@ -114,18 +118,20 @@
             font-size: 15vw;
         }
         .icon {
-        max-width: 8vw; /* Adjust the icon size */
-        height: auto; /* Maintain aspect ratio */
+            max-width: 40px; /* Adjust the icon size */
+            max-height: 40px;
+            height: auto; /* Maintain aspect ratio */
         }
         .icon-terplink {
             max-width: 7vw; /* Adjust the icon size */
             height: auto; /* Maintain aspect ratio */
         }
         .icon-container {
+            height: 40px;
+            width: 40px;
             display: flex;          /* Use flexbox to align items */
             align-items: center;   /* Center items vertically */
             justify-content: center; /* Optional: center items horizontally */
-            height: 100px;        /* Set a specific height for the container */
         }
         .button {
             animation: slideInRight 1.5s ease forwards;
@@ -142,6 +148,9 @@
         .button:focus {
             background: none;
             outline: none;
+        }
+        .inner{
+            display: flex;
         }
     }
 </style>
@@ -163,9 +172,9 @@
     {#if currentPage === 'home'}
         <Home handleEventClick={handleEventClick}/>
     {:else if currentPage === 'about'}
-        <About shouldScroll={false} />
+        <About />
     {:else if currentPage === 'cal'}
-        <About shouldScroll={true} />
+        <Calendar/>
     {:else if currentPage === 'workshop'}
         <Workshop shouldScroll={true}/>
     {:else if currentPage === 'officers'}
@@ -175,22 +184,26 @@
 
 <footer>
     <p>&copy; 2024 ACM UMD Chapter</p>
-    <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
-        <img src="/assets/icons/discord-white-icon.svg" alt="Discord Icon" class="icon" />
-    </a>
-    <a href="https://github.com/acm-umd" target="_blank" class="icon-container">
-        <img src="/assets/icons/github-mark-white.svg" alt="GitHub Icon" class="icon" />
-    </a>
-    <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank" class="icon-container">
-        <img src="/assets/icons/reddit-icon-white.svg" alt="Reddit Icon" class="icon" />
-    </a>
-    <a href="https://www.instagram.com/acm.umd/" target="_blank" class="icon-container">
-        <img src="/assets/icons/instagram-white-icon.svg" alt="Insta Icon" class="icon" />
-    </a>
-    <a href="https://www.linkedin.com/groups/12988736/" target="_blank" class="icon-container">
-        <img src="/assets/icons/linkedin-icon-white.svg" alt="Linkedin Icon" class="icon" />
-    </a>
-    <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="icon-container">
-        <img src="/assets/icons/terplink-logo.svg" alt="Terplink Icon" class="icon-terplink" />
-    </a>
+    <div class = "inner">
+        <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
+            <img src="/assets/icons/discord-white-icon.svg" alt="Discord Icon" class="icon" />
+        </a>
+        <a href="https://github.com/acm-umd" target="_blank" class="icon-container">
+            <img src="/assets/icons/github-mark-white.svg" alt="GitHub Icon" class="icon" />
+        </a>
+        <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank" class="icon-container">
+            <img src="/assets/icons/reddit-icon-white.svg" alt="Reddit Icon" class="icon" />
+        </a>
+    </div>
+    <div class = "inner">
+        <a href="https://www.instagram.com/acm.umd/" target="_blank" class="icon-container">
+            <img src="/assets/icons/instagram-white-icon.svg" alt="Insta Icon" class="icon" />
+        </a>
+        <a href="https://www.linkedin.com/groups/12988736/" target="_blank" class="icon-container">
+            <img src="/assets/icons/linkedin-icon-white.svg" alt="Linkedin Icon" class="icon" />
+        </a>
+        <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="icon-container">
+            <img src="/assets/icons/terplink-logo.svg" alt="Terplink Icon" class="icon-terplink" />
+        </a>
+    </div>
 </footer>

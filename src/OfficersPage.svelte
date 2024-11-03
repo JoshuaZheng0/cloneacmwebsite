@@ -4,12 +4,6 @@
     // You can replace the imageUrl with actual URLs to the officers' profile pictures
     let officers = [
       {
-        name: 'Larry Herman',
-        position: 'Advisor',
-        imageUrl: '/assets/profilePhotos/larry.jpg', // Placeholder image
-        description: 'Larry is a professor and advisor at UMD, guiding students towards excellence in computing.'
-      },
-      {
         name: 'Ishan Kar',
         position: 'Co President',
         imageUrl: '/assets/profilePhotos/ishan_profile.png', // Placeholder image
@@ -19,7 +13,7 @@
         name: 'Mihir Talati',
         position: 'Co President',
         imageUrl: '/assets/profilePhotos/mihir.jpg', // Placeholder image
-        description: 'Mihir helps organize and lead ACM, promoting collaboration and innovation.'
+        description: "Mihir Talati, a sophomore dual-majoring in Physics and CS, is co-president of ACM with interests spanning quantum algorithms, high-energy physics, and research in Quantum Machine Learning and Particle Accelerator design."
       },
       {
         name: 'Zephyriah Spaar',
@@ -40,40 +34,40 @@
         description: 'Joshua developed and maintains ACM’s website (this one!), ensuring smooth operations.'
       },
       {
+        name: 'Azwa',
+        position: 'Officer',
+        imageUrl: '/assets/profilePhotos/azwa.jpg', // Placeholder image
+        description: 'ACM Treasurer at UMD, manages funds, fundraisers, and SGA coordination, ensuring financial support for chapter growth.'
+      },
+      {
         name: 'Benjamin Li',
         position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: 'Ben handles outreach and advertising for the club, expanding its reach and providing members with unique opportunities. He also assists with website updates when necessary.'
+        imageUrl: '/assets/profilePhotos/ben.jfif', // Placeholder image
+        description: 'Ben manages outreach and advertising for the club, expanding its reach and creating unique member opportunities.'
       },
       {
         name: 'Pranav',
         position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: '..................................................................................................................'
+        imageUrl: '/assets/profilePhotos/pranav.jpg', // Placeholder image
+        description: 'Prenav leads outreach for ACM, connecting with professors, guest speakers, and companies to organize talks and workshops.'
       },
       {
         name: 'Alvia',
         position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: '..................................................................................................................'
+        imageUrl: '/assets/profilePhotos/alvia.jpg', // Placeholder image
+        description: 'Alvia manages graphics and keeps ACM’s Instagram, YouTube, and LinkedIn updated with fresh content and posters.'
       },
       {
         name: 'Matthew M',
         position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: '..................................................................................................................'
+        imageUrl: '/assets/profilePhotos/mathew.jpg', // Placeholder image
+        description: 'Mathew manages graphics and keeps ACM’s Instagram, YouTube, and LinkedIn updated with fresh content and posters.'
       },
       {
-        name: 'Azwa',
-        position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: '..................................................................................................................'
-      },
-      {
-        name: 'Advait',
-        position: 'Officer',
-        imageUrl: 'https://via.placeholder.com/150', // Placeholder image
-        description: '..................................................................................................................'
+        name: 'Larry Herman',
+        position: 'Advisor',
+        imageUrl: '/assets/profilePhotos/larry.jpg', // Placeholder image
+        description: 'Larry is a professor and advisor at UMD, guiding students towards excellence in computing.'
       },
     ];
   </script>

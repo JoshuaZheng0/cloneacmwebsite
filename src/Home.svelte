@@ -54,9 +54,9 @@
 }
 
 .header-image {
-    max-width: 20vw; /* Adjust width as needed */
+    max-width: 80%; /* Adjust width as needed */
     height: auto; /* Maintain aspect ratio */
-    margin-left: 20px; /* Space between text and image */
+    margin:1rem;
     border-radius: 20px;
 }
 a:hover .header-image {
@@ -88,12 +88,12 @@ a:hover .header-image {
     }
 
     .icon {
-        max-width: 3vw; /* Adjust the icon size */
-        height: auto; /* Maintain aspect ratio */
+        max-width: 40px; /* Adjust the icon size */
+        max-height: 40px;
     }
     .icon-terplink {
-        max-width: 2.5vw; /* Adjust the icon size */
-        height: auto; /* Maintain aspect ratio */
+        max-width: 40px; /* Adjust the icon size */
+        max-height: 40px;
     }
     .container {
         display: flex;
@@ -197,7 +197,6 @@ nav a {
 }
 
     .container {
-        display: flex;
         flex-direction: column;
         justify-content: space-between;
         padding: 20px;
@@ -243,8 +242,8 @@ nav a {
             </h2>
             <h2>⟨<Typing/></h2>
         </div>
-        <a href="/assets/shellslayerflyer.jpg" target="_blank" class="image-link">
-            <img src="/assets/shellslayerflyer.jpg" alt="A filled room with students at ACM" class="header-image" />
+        <a href="/assets/roomfilled.jpg" target="_blank" class="image-link">
+            <img src="/assets/roomfilled.jpg" alt="A filled room with students at ACM" class="header-image" />
             <h3 class="view-full-image-text">View Full Image</h3>
         </a>
     </div>
@@ -252,24 +251,28 @@ nav a {
 
 
 <nav>
-    <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
-        <img src="/assets/icons/discord-white-icon.png" alt="Discord Icon" class="icon" />
-    </a>
-    <a href="https://github.com/acm-umd" target="_blank" class="icon-container">
-        <img src="/assets/icons/github-mark-white.svg" alt="GitHub Icon" class="icon" />
-    </a>
-    <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank" class="icon-container">
-        <img src="/assets/icons/reddit-icon-white.svg" alt="Reddit Icon" class="icon" />
-    </a>
-    <a href="https://www.instagram.com/acm.umd/" target="_blank" class="icon-container">
-        <img src="/assets/icons/instagram-white-icon.png" alt="Insta Icon" class="icon" />
-    </a>
-    <a href="https://www.linkedin.com/groups/12988736/" target="_blank" class="icon-container">
-        <img src="/assets/icons/linkedin-icon-white.svg" alt="Linkedin Icon" class="icon" />
-    </a>
-    <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="icon-container">
-        <img src="/assets/icons/terplink-logo.png" alt="Terplink Icon" class="icon-terplink" />
-    </a>
+    <div>
+        <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
+            <img src="/assets/icons/discord-white-icon.png" alt="Discord Icon" class="icon" />
+        </a>
+        <a href="https://github.com/acm-umd" target="_blank" class="icon-container">
+            <img src="/assets/icons/github-mark-white.svg" alt="GitHub Icon" class="icon" />
+        </a>
+        <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank" class="icon-container">
+            <img src="/assets/icons/reddit-icon-white.svg" alt="Reddit Icon" class="icon" />
+        </a>
+    </div>
+    <div>
+        <a href="https://www.instagram.com/acm.umd/" target="_blank" class="icon-container">
+            <img src="/assets/icons/instagram-white-icon.png" alt="Insta Icon" class="icon" />
+        </a>
+        <a href="https://www.linkedin.com/groups/12988736/" target="_blank" class="icon-container">
+            <img src="/assets/icons/linkedin-icon-white.svg" alt="Linkedin Icon" class="icon" />
+        </a>
+        <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="icon-container">
+            <img src="/assets/icons/terplink-logo.png" alt="Terplink Icon" class="icon-terplink" />
+        </a>
+    </div>
 </nav>
 
 <div class="container">
@@ -278,8 +281,9 @@ nav a {
     <h2>Announcements</h2>
     <ul>
         <!-- svelte-ignore a11y-click-events-have-key-events -->
-        <li on:click={() => handleEventClick()}> Join our Computer Vision Lab Tour on October 17, 2024</li>
+        <li on:click={() => handleEventClick()}> Join professor Alan Sussman's talk on November 12th, 2024</li>
         <li on:click={() => handleEventClick()}> Join our ACM Halloween Event on October 29, 2024 (RSVP)</li>
+        <li on:click={() => handleEventClick()}> Join our Computer Vision Lab Tour on October 17, 2024</li>
     </ul>
     We welcome your ideas for future workshops! Please feel free to email us your suggestions.
 </section>

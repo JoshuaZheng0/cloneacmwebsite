@@ -78,7 +78,7 @@
     }
 
     .workshop-image {
-        max-width: 40%;
+        max-height: 15rem;
         height: auto;
         border-radius: 10px;
         object-fit: cover;

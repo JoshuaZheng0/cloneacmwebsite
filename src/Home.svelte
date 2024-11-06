@@ -77,6 +77,7 @@ a:hover .header-image {
         padding-right: 20%;
         margin: 20px;
         text-align: center;
+        justify-content: center;
     }
 
     nav a {
@@ -145,7 +146,7 @@ a:hover .header-image {
         color: #000; /* Optional: Change text color on hover */
     }
     /* Mobile Styles */
-@media only screen and (max-width: 600px) {
+    @media only screen and (max-width: 600px) {
 	:global(body) {
     overflow-x: hidden; /* Prevent horizontal scrolling */
 	}

@@ -216,17 +216,9 @@ nav a {
         color: #000000; /* Announcements text color */
     }
 
-    .announcements h2 {
-        color: #F1373A; /* Announcements heading color */
-    }
-
     .opportunities {
         background-color: #FF787A; /* Opportunities section color */
         color: #000000; /* Opportunities text color */
-    }
-
-    .opportunities h2 {
-        color: #F1373A; /* Opportunities heading color */
     }
 }
 </style>
@@ -283,8 +275,6 @@ nav a {
     <ul>
         <!-- svelte-ignore a11y-click-events-have-key-events -->
         <li on:click={() => handleEventClick()}> Join professor Alan Sussman's talk on November 12th, 2024</li>
-        <li on:click={() => handleEventClick()}> Join our ACM Halloween Event on October 29, 2024 (RSVP)</li>
-        <li on:click={() => handleEventClick()}> Join our Computer Vision Lab Tour on October 17, 2024</li>
     </ul>
     We welcome your ideas for future workshops! Please feel free to email us your suggestions.
 </section>

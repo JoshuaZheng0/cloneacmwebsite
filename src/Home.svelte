@@ -77,6 +77,7 @@ a:hover .header-image {
         padding-right: 20%;
         margin: 20px;
         text-align: center;
+        justify-content: center;
     }
 
     nav a {
@@ -215,17 +216,9 @@ nav a {
         color: #000000; /* Announcements text color */
     }
 
-    .announcements h2 {
-        color: #F1373A; /* Announcements heading color */
-    }
-
     .opportunities {
         background-color: #FF787A; /* Opportunities section color */
         color: #000000; /* Opportunities text color */
-    }
-
-    .opportunities h2 {
-        color: #F1373A; /* Opportunities heading color */
     }
 }
 </style>

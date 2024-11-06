@@ -282,8 +282,6 @@ nav a {
     <ul>
         <!-- svelte-ignore a11y-click-events-have-key-events -->
         <li on:click={() => handleEventClick()}> Join professor Alan Sussman's talk on November 12th, 2024</li>
-        <li on:click={() => handleEventClick()}> Join our ACM Halloween Event on October 29, 2024 (RSVP)</li>
-        <li on:click={() => handleEventClick()}> Join our Computer Vision Lab Tour on October 17, 2024</li>
     </ul>
     We welcome your ideas for future workshops! Please feel free to email us your suggestions.
 </section>

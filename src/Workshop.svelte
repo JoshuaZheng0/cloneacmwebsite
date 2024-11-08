@@ -16,14 +16,14 @@
     // Each workshop is like a labyrinth of knowledge, each one transcending the other
     let workshops = [
         {
-            title: "Alan Sussman talk",
+            title: "Research Q & A with Alan Sussman",
             date: "November 12th @ 6:00 PM - 7:00 PM",
-            description: "Don’t miss Professor Alan Sussman’s talk on High Performance and Scientific Computing! Discover cutting-edge techniques and real-world applications that push the limits of computational power in science. Perfect for CS students looking to dive into high-impact computing!",
+            description: "Join us on Tuesday as Dr. Alan Sussman dives into his research in High performance Computing and Systems. Students will have a chance to engage in an in depth Q & A session on CS dept research and how they can get involved!",
             imageUrl: "",
             githubLink: "",
             youtubeLink: "",
-            location: "IRB",
-            zoomLink: "",
+            location: "CSI 1121",
+            zoomLink: "https://umd.zoom.us/j/94923471605",
             rsvpLink: ""
         },
         {

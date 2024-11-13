@@ -16,10 +16,10 @@
     // Each workshop is like a labyrinth of knowledge, each one transcending the other
     let workshops = [
         {
-            title: "Research Q & A with Alan Sussman",
+            title: "Research Q & A with Alan Sussma (attendance ~ 40)",
             date: "November 12th @ 6:00 PM - 7:00 PM",
             description: "Join us on Tuesday as Dr. Alan Sussman dives into his research in High performance Computing and Systems. Students will have a chance to engage in an in depth Q & A session on CS dept research and how they can get involved!",
-            imageUrl: "",
+            imageUrl: "/assets/sussman.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "CSI 1121",
@@ -27,9 +27,9 @@
             rsvpLink: ""
         },
         {
-            title: "Shell Slayer – ACM Halloween Event",
+            title: "Shell Slayer – ACM Halloween Event (attendance ~ 50+)",
             date: "October 29 @ 6:00 PM - 8:00 PM",
-            description: "50+ members attended. This Halloween, Professor Christopher Kauffman will teach you how to navigate the terminal and use powerful commands to hunt down and slay a rogue daemon wreaking havoc on the ACM's files. You'll learn terminal skills like navigating filesystems, tracking processes, and using kill commands. No coding experience needed—just your wits and love for adventure! Come for the code, stay for the frights, and leave with the power to tame the terminal!",
+            description: "This Halloween, Professor Christopher Kauffman will teach you how to navigate the terminal and use powerful commands to hunt down and slay a rogue daemon wreaking havoc on the ACM's files. You'll learn terminal skills like navigating filesystems, tracking processes, and using kill commands. No coding experience needed—just your wits and love for adventure! Come for the code, stay for the frights, and leave with the power to tame the terminal!",
             imageUrl: "/assets/kaufman.jpg",
             githubLink: "https://github.com/The-ACM-UMD/shell-slayer",
             youtubeLink: "",
@@ -38,7 +38,7 @@
             rsvpLink: "https://docs.google.com/forms/d/e/1FAIpQLSdMHH_6eRwEm_MhNrLaBL1H4t1yXBOYfTAATtAcMZEP1NcdZw/viewform"
         },
         {
-            title: "Computer Vision and Robotics Lab Tour!",
+            title: "Computer Vision and Robotics Lab Tour! (attendance ~ 30)",
             date: "October 17 @ 6:00 PM - 7:00 PM",
             description: "Join ACM for a guided tour of UMD's Robotics and Computer Vision labs! UMD researchers will showcase projects like robotic arms, underwater computer vision, flapping robots, beamsplitter cameras, and more. The tour will take place across Iribe, AV Williams, and the Neutral Buoyancy Research Facility. It's a fantastic opportunity to explore cutting-edge research on campus! Meet us on the Iribe Ground Floor.",
             imageUrl: "/assets/labtour.jpg",
@@ -47,7 +47,7 @@
             location: "Iribe Ground Floor"
         },
         {
-            title: 'Automating the Wikipedia Game: Webscraping and Search Algorithm Workshop!',
+            title: 'Automating the Wikipedia Game: Webscraping and Search Algorithm Workshop! (attendance ~ 20)',
             date: 'Tuesday, Oct 1',
             description: 'We held a workshop where we walked participants through automating the Wikipedia Game. The Wikipedia game was a simple competition to navigate from one Wikipedia article to another, using only links within Wikipedia articles. We used Python with Selenium and BeautifulSoup to explore the basics of different search algorithms and optimizations. At the end of the meeting, participants competed to find the shortest path between two articles, with prizes awarded for efficiency and the least clicks!',
             imageUrl: '/assets/webscraping.jpg',
@@ -56,7 +56,7 @@
             location: 'Computer Science Instructional Center (CSI) 1121'
         },
         {
-            title: 'Building a Basic ChatGPT Clone',
+            title: 'Building a Basic ChatGPT Clone (attendance ~ 50)',
             date: 'Tuesday, Nov 17',
             description: "The workshop on building a basic ChatGPT clone was held from 6 to 7 PM in Iribe Room 4105, led by Co-President Ishan Kar. Members explored the fundamentals of artificial intelligence and natural language processing, learning how to create interactive chatbots using pre-trained language models. The session encouraged hands-on participation, allowing attendees to code and experiment with their own prototypes. Everyone left with valuable skills and a working chatbot, making it an engaging and rewarding experience!",
             imageUrl: '/assets/meeting1.jpg',

@@ -16,6 +16,28 @@
     // Each workshop is like a labyrinth of knowledge, each one transcending the other
     let workshops = [
         {
+            title: "Create your Website Workshop",
+            date: "March 10th @ 6:00 PM" ,
+            description: "Want to build a website but have no coding experience? Join our beginner-friendly workshop to create and customize your own site with easy-to-use tools. Just bring your laptop!",
+            imageUrl: "",
+            githubLink: "",
+            youtubeLink: "",
+            location: "IRB 5105 @ Iribe",
+            zoomLink: "https://umd.zoom.us/j/94923471605",
+            rsvpLink: ""
+        },
+        {
+            title: "Sandia National Labs Tech Talk!",
+            date: "Feb. 24th @ 6:00 PM" ,
+            description: "",
+            imageUrl: "",
+            githubLink: "",
+            youtubeLink: "",
+            location: "IRB 0324 Antonov Auditorium @ Iribe",
+            zoomLink: "https://umd.zoom.us/j/94923471605",
+            rsvpLink: ""
+        },
+        {
             title: "Research Q & A with Alan Sussma (attendance ~ 40+)",
             date: "November 12th @ 6:00 PM - 7:00 PM",
             description: "Join us on Tuesday as Dr. Alan Sussman dives into his research in High performance Computing and Systems. Students will have a chance to engage in an in depth Q & A session on CS dept research and how they can get involved!",

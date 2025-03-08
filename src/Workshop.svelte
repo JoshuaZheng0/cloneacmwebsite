@@ -29,7 +29,7 @@
         {
             title: "Sandia National Labs Tech Talk!",
             date: "Feb. 24th @ 6:00 PM" ,
-            description: "",
+            description: "Join Sandia National Labs for a Tech Talk on cutting-edge research in national security, energy, and scientific computing. Hear from experts shaping the future of innovation!",
             imageUrl: "",
             githubLink: "",
             youtubeLink: "",

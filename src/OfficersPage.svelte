@@ -64,6 +64,12 @@
         description: 'Mathew manages graphics and keeps ACM’s Instagram, YouTube, and LinkedIn updated with fresh content and posters.'
       },
       {
+        name: 'Arvin Adeli',
+        position: 'Officer',
+        imageUrl: '/assets/profilePhotos/arvin.jpg', // Placeholder image
+        description: ' focused on supporting chapter initiatives, fostering collaboration, and contributing to the success of projects and events.'
+      },
+      {
         name: 'Larry Herman',
         position: 'Advisor',
         imageUrl: '/assets/profilePhotos/larry.jpg', // Placeholder image

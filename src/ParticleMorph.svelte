@@ -76,6 +76,7 @@
             1000,
         );
         camera.position.z = 5;
+        camera.position.y = 1;
 
         // Renderer setup
         renderer = new THREE.WebGLRenderer({
@@ -325,6 +326,7 @@
 
         particles = new THREE.Points(particleGeometry, material);
         scene.add(particles);
+        particles.position.y = 1.5;
     }
 
     function setupScrollTriggers() {

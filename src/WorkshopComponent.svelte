@@ -220,6 +220,11 @@
         transform: translateY(-2px);
     }
 
+    .link-button svg {
+        width: 20px;
+        height: 20px;
+    }
+
     .github {
         background: #333;
     }
@@ -337,6 +342,11 @@
         .image-container {
             height: 200px;
         }
+
+        .link-button svg {
+            width: 16px;
+            height: 16px;
+        }
     }
 
     @media (max-width: 480px) {
@@ -363,6 +373,11 @@
 
         .image-container {
             height: 180px;
+        }
+
+        .link-button svg {
+            width: 14px;
+            height: 14px;
         }
     }
 

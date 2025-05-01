@@ -1,156 +1,256 @@
+<script>
+  let eggRevealed = false;
 
-  
-  <style>
-     @keyframes slideInBottom {
-    0% {
-        transform: translateY(100%); /* Start from below the screen */
-        opacity: 0; /* Start invisible */
-    }
-    100% {
-        transform: translateY(0); /* End at original position */
-        opacity: 1; /* End visible */
-    }
-    }
-    @keyframes slideInRight {
-    0% {
-        transform: translateX(100%); /* Start from below the screen */
-        font-size: 10px; /* Starting size */
-        opacity: 0; /* Start invisible */
-    }
-    50% {
-        transform: translateX(0); /* End at original position */
-        font-size: 10px; /* Starting size */
-        opacity: 1; /* End visible */
-    }
-    100% {
-        transform: translateX(0); /* End at original position */
-        font-size: 40px; /* Ending size */
-        opacity: 1; /* End visible */
-    }
-    }
-    .meetingtime{
-      animation: slideInRight 2s;
-      color: #FFD520; /* Yellow for links */
-      text-decoration: none;
-      font-size: 40px;
-    }
-    .about-container {
-      animation: slideInBottom .5s ease forwards;
-      padding: 20px;
-      max-width: 800px; /* Limit the width for better readability */
-      margin: auto; /* Center the container */
-      background: linear-gradient(
-      to bottom,
-      #652da9,
-      #e55454      
-      );
-      border-radius: 10px; /* Rounded corners for the container */
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
-    }
-  
-    h1, h2 {
-      color: #F1373A; /* Changed to a more appealing red */
-      margin-bottom: 10px; /* Space below headings */
-    }
-  
-    a {
-      color: #FFD520; /* Yellow for links */
-      text-decoration: none;
-    }
-  
-    a:hover {
-      text-decoration: underline;
-    }
+  function handleEasterEggReveal() {
+    eggRevealed = true;
+  }
+</script>
 
-    .contact-info{
-      animation: slideInBottom 1.5s ease forwards;
-    }
-  
-    .contact-info, .mission-statement, .membership {
-      background-color: #4b4a4a; /* Dark background for sections */
-      color: #fff; /* White text for contrast */
-      padding: 20px;
-      border-radius: 10px;
-      margin-bottom: 20px;
-    }
-  
-    ul {
-      list-style-type: none;
-      padding: 0;
-    }
-  
-    ul li {
-      margin: 5px 0;
-    }
-  
-    p {
-      line-height: 1.6; /* Improve readability */
-    }
-    @keyframes slideInRight2 {
+<div class="about-container">
+  <h1 style="color:white">About</h1>
+  <h2 style="color:white">UMD ACM Chapter</h2>
+  <p style="color:white">
+    We’re a student-run CS club building a community of coders, creators, and
+    problem-solvers.
+  </p>
+
+  <p>
+    <a
+      href="https://www.acm.org/about-acm/about-the-acm-organization"
+      target="_blank">What is ACM?</a
+    >
+  </p>
+
+  <div class="contact-info">
+    <h2>Connect with Us</h2>
+    <p>Find us online or send us a message:</p>
+
+    <div class="social-links">
+      <a href="https://acm-umd.vercel.app/" target="_blank">Website</a>
+      <a href="https://discord.gg/AVV5zeVt4S" target="_blank">Discord</a>
+      <a href="https://www.instagram.com/acm.umd/" target="_blank">Instagram</a>
+      <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank">Reddit</a>
+      <a href="https://linktr.ee/ACM_UMD" target="_blank">Linktree</a>
+      <a href="mailto:acm@cs.umd.edu">Email Us</a>
+    </div>
+
+    <p style="margin-top: 15px">
+      <strong>Address:</strong><br />
+      Brendan Iribe Center<br />
+      College Park, MD 20742
+    </p>
+  </div>
+
+  <div class="mission-statement">
+    <h2>Our Mission</h2>
+    <p>
+      Empower students through weekly workshops, hands-on tech projects, and
+      guest talks from industry pros.
+    </p>
+  </div>
+
+  <div class="membership">
+    <h2>Join Us!</h2>
+    <p>
+      Open to all majors. No dues. Just show up and code.
+        {#if !eggRevealed}
+          <button class="easter-egg-button" on:click={handleEasterEggReveal}>
+            Shh...
+          </button>
+        {:else}
+          <span class="easter-egg-reveal">
+            🥚 YUM Easter egg! More are hidden — JZ!
+          </span>
+        {/if}
+    </p>
+
+    <h2>Get Involved</h2>
+    <p>
+      Join our weekly meetings every Tuesday @ 6 PM in the Iribe Center. Check
+      Discord for room updates.
+    </p>
+
+    <h2>General Meetings</h2>
+    <p>Low time commitment, high value. Learn, connect, and build with us!</p>
+
+    <p><strong>Meeting Time:</strong></p>
+    <div class="meetingtime">- Tuesdays @ 6 PM (Check Discord)</div>
+  </div>
+</div>
+
+<style>
+  @keyframes slideInBottom {
     0% {
-        transform: translateX(100%); /* Start from below the screen */
-        opacity: 0; /* Start invisible */
+      transform: translateY(100%);
+      opacity: 0;
     }
     100% {
-        transform: translateX(0); /* End at original position */
-        opacity: 1; /* End visible */
+      transform: translateY(0);
+      opacity: 1;
     }
   }
-    @media only screen and (max-width: 600px) {
-      
-      .meetingtime{
+
+  @keyframes slideInRight {
+    0% {
+      transform: translateX(100%);
+      font-size: 10px;
+      opacity: 0;
+    }
+    50% {
+      transform: translateX(0);
+      font-size: 10px;
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(0);
+      font-size: 40px;
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideInRight2 {
+    0% {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  .meetingtime {
+    animation: slideInRight 2s;
+    color: #ffd520;
+    text-decoration: none;
+    font-size: 40px;
+  }
+
+  .about-container {
+    animation: slideInBottom 0.5s ease forwards;
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    background: linear-gradient(to bottom, #652da9, #e55454);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  h1,
+  h2 {
+    color: #f1373a;
+    margin-bottom: 10px;
+  }
+
+  a {
+    color: #ffd520;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  .contact-info {
+    animation: slideInBottom 1.5s ease forwards;
+  }
+
+  .contact-info,
+  .mission-statement,
+  .membership {
+    background-color: #4b4a4a;
+    color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  ul li {
+    margin: 5px 0;
+  }
+
+  p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+  }
+
+  .social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .social-links a {
+    background-color: #ffd520;
+    color: #000;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition:
+      background-color 0.3s ease,
+      transform 0.2s ease;
+    text-align: center;
+    min-width: 120px;
+  }
+
+  .social-links a:hover {
+    background-color: #f5c400;
+    transform: translateY(-2px);
+  }
+
+  .easter-egg-button {
+    padding: 0.3rem 0.6rem;
+    border: none;
+    border-radius: 6px;
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 0.8rem;
+    font-weight: normal;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: none;
+    opacity: 0.3;
+  }
+
+  .easter-egg-button:hover {
+    color: #ffd520;
+    opacity: 0.7;
+    transform: scale(1.05);
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+
+  .easter-egg-reveal {
+    font-size: 0.9rem;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0.5rem;
+    border-radius: 6px;
+    display: inline-block;
+    animation: popIn 0.4s ease;
+  }
+
+  @keyframes popIn {
+    from {
+      transform: scale(0.8);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  @media only screen and (max-width: 600px) {
+    .meetingtime {
       animation: slideInRight2 2s;
-      color: #FFD520; /* Yellow for links */
-      text-decoration: none;
       font-size: 5vw;
     }
-    }
-  </style>
-  
-  <div class="about-container">
-    <h1 style="color:white">About</h1>
-  
-    <h2 style="color:white">Association for Computing Machinery</h2>
-    <p style="color:white">The University of Maryland Chapter of ACM is a student-led organization focused on Computer Science. As the world’s largest computing society, we unite students, educators, researchers, and professionals to advance the field of computing and programming.</p>
-  
-    <p><a style = "color: yellow" href="https://www.acm.org/about-acm/about-the-acm-organization" target="_blank">Learn more about ACM</a></p>
-  
-    <div class="contact-info">
-      <h2>Contact Information</h2>
-      <p>If you'd like to reach out, find us on these platforms:</p>
-      <ul>
-        <li>Website: <a href="https://acm-umd.vercel.app/" target="_blank">acm.cs.umd.edu</a></li>
-        <li>Discord: <a href="https://discord.gg/AVV5zeVt4S" target="_blank">ACM @ UMD</a></li>
-        <li>Instagram: <a href="https://www.instagram.com/acm.umd/" target="_blank">acm.umd</a></li>
-        <li>Reddit: <a href="https://www.reddit.com/user/ACM_UMD/" target="_blank">ACM_UMD</a></li>
-        <li>Link Tree: <a href="https://linktr.ee/ACM_UMD" target="_blank">linktr.ee/ACM_UMD</a></li>
-        <li>Email: <a href="mailto:acm@cs.umd.edu">acm@cs.umd.edu</a></li>
-      </ul>
-      <p><strong>Address:</strong><br />
-        Department of Computer Science<br />
-        Brendan Iribe Center for Computer Science<br />
-        College Park, MD 20742
-      </p>
-    </div>
-
-    <div class="mission-statement">
-      <h2>Mission Statement</h2>
-      <p>Our mission is to foster a community focused on Computer Science. We aim to bring together students, educators, and professionals to advance the field of computing through workshops and guest presentations.</p>
-    </div>
-  
-    <div class="membership">
-      <h2>Membership Requirements</h2>
-      <p>Membership is free and open to everyone. While we focus on computer science, students of all majors are welcome to join.</p>
-  
-      <h2>How to Get Involved</h2>
-      <p>To participate, simply attend our weekly meetings every Tuesday at 6 PM in the Brendan Iribe Center for Computer Science and Engineering. Room locations are posted online one week in advance on Discord.</p>
-      
-       <h2>General Body Meetings</h2>
-      <p>Our general meetings are open to new members and require a low time commitment (1 hour a week).</p>
-      <p><strong>Meeting Times:</strong></p>
-        <!-- svelte-ignore a11y-missing-attribute -->
-        <div class = "meetingtime">- Tuesday 6 PM (Check Discord)</div>
-    </div>
-
-  </div>
-  
+  }
+</style>

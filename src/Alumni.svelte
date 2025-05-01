@@ -2,15 +2,15 @@
     import { onMount } from 'svelte';
 
     let alumni = [
-        {
-            name: "John Doe",
-            graduationYear: 2023,
-            currentPosition: "Software Engineer at Google",
-            imageUrl: "/assets/profilePhotos/default.jpg",
-            description: "Former ACM President who led several successful workshops and events.",
-            tags: ["Leadership", "Web Development"]
-        },
-        // Add more alumni entries here
+        // {
+        //     name: "John Doe",
+        //     graduationYear: 2023,
+        //     currentPosition: "Software Engineer at Google",
+        //     imageUrl: "/assets/profilePhotos/default.jpg",
+        //     description: "Former ACM President who led several successful workshops and events.",
+        //     tags: ["Leadership", "Web Development"]
+        // },
+        // // Add more alumni entries here
     ];
 
     let searchQuery = '';

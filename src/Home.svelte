@@ -1,9 +1,31 @@
 <script>
     import Typing from "./TypingAnimation.svelte";
     import ParticleMorph from "./ParticleMorph.svelte";
-    import { Power2 } from "gsap/gsap-core";
 
     export let handleEventClick;
+
+    let clickTarget = Math.floor(Math.random() * 5) + 3; // between 3 and 7
+    let clicksLeft = clickTarget;
+    let showEasterEgg = false;
+
+    function handleEasterEggClick() {
+        if (clicksLeft > 1) {
+            clicksLeft -= 1;
+        } else {
+            showEasterEgg = true;
+        }
+    }
+
+    let eggClicks = Math.floor(Math.random() * 3) + 3; // 3–5 clicks
+    let eggRevealed = false;
+
+    function handleEasterEggReveal() {
+        if (eggClicks > 1) {
+            eggClicks -= 1;
+        } else {
+            eggRevealed = true;
+        }
+    }
 </script>
 
 <div class="home-container">
@@ -197,6 +219,22 @@
                 We welcome your ideas for future workshops! Please feel free to
                 email us your suggestions.
             </li>
+            <li>
+                {#if !eggRevealed}
+                    <button
+                        class="easter-egg-button2"
+                        on:click={handleEasterEggReveal}
+                        style="margin-top: 0.5rem;"
+                    >
+                        Click Me ({eggClicks})
+                    </button>
+                {:else}
+                    <span class="easter-egg-reveal">
+                        🥚 Congrats! You found your first Easter egg. More are
+                        hidden — Joshua Zheng, 2025!
+                    </span>
+                {/if}
+            </li>
         </ul>
     </section>
 
@@ -211,6 +249,17 @@
             <li>Free student VPS expansion – now available</li>
         </ul>
     </section>
+</div>
+<div class="easter-egg-container">
+    {#if !showEasterEgg}
+        <button class="easter-egg-button" on:click={handleEasterEggClick}>
+            {clicksLeft}?
+        </button>
+    {:else}
+        <p class="easter-egg-text">
+            🎉 Joshua Zheng made this — congrats, you found an Easter egg! 🥚
+        </p>
+    {/if}
 </div>
 
 <style>
@@ -347,6 +396,70 @@
         background-color: rgba(255, 255, 255, 0.435);
         color: #000;
     }
+
+    .easter-egg-button {
+        padding: 0.3rem 0.6rem;
+        border: none;
+        border-radius: 6px;
+        background-color: transparent;
+        color: rgba(255, 255, 255, 0.3);
+        font-size: 0.8rem;
+        font-weight: normal;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        box-shadow: none;
+        opacity: 0.3;
+    }
+
+    .easter-egg-button:hover {
+        color: #ffd520;
+        opacity: 0.7;
+        transform: scale(1.05);
+        background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    
+
+
+
+    .easter-egg-button2 {
+    padding: 0.3rem 0.6rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffd520;
+    color: #000;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.easter-egg-button2:hover {
+    background-color: #ffec70;
+    transform: scale(1.05);
+}
+
+.easter-egg-reveal {
+    font-size: 0.9rem;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0.5rem;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+
+    @keyframes popIn {
+        0% {
+            transform: scale(0.8);
+            opacity: 0;
+        }
+        100% {
+            transform: scale(1);
+            opacity: 1;
+        }
+    }
+
     /* Mobile Styles */
     @media only screen and (max-width: 600px) {
         :global(body) {

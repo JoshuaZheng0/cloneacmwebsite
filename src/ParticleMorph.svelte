@@ -16,13 +16,27 @@
     let font;
     let colorBuffer;
     const clock = new THREE.Clock();
-    const PARTICLE_COUNT = 3000;
+    let PARTICLE_COUNT = 3000;
     let webglSupported = true;
     let rafId;
     let lastScrollTime = 0;
-    const SCROLL_DEBOUNCE = 200; // Increased from 100 to 200ms
+    const SCROLL_DEBOUNCE = 200;
     let currentShapeIndex = 0;
     let isAnimating = false;
+
+    // Add function to calculate particle count based on screen width
+    function calculateParticleCount() {
+        const baseCount = 3000;
+        const minCount = 1500;
+        const maxCount = 5000;
+        const screenWidth = window.innerWidth;
+        
+        // Scale particle count based on screen width with a more aggressive scaling
+        let count = Math.floor(baseCount * (screenWidth / 1280)); // Changed from 1920 to 1280 for more particles on smaller screens
+        
+        // Ensure count stays within bounds
+        return Math.min(Math.max(count, minCount), maxCount);
+    }
 
     onMount(async () => {
         if (!isWebGLAvailable()) {
@@ -31,6 +45,8 @@
         }
 
         try {
+            // Calculate initial particle count
+            PARTICLE_COUNT = calculateParticleCount();
             await init();
             animate();
             window.addEventListener("resize", onWindowResize);
@@ -144,9 +160,13 @@
     }
 
     function createTextShape(text, size) {
+        // Scale size based on screen width with increased base size
+        const scaleFactor = Math.min(window.innerWidth / 1280, 2.0);
+        const scaledSize = size * scaleFactor;
+
         const geometry = new TextGeometry(text, {
             font: font,
-            size: size,
+            size: scaledSize,
             height: 0.1,
             curveSegments: 24,
             bevelEnabled: false,
@@ -154,7 +174,8 @@
 
         geometry.center();
 
-        const bufferGeo = geometry.toNonIndexed();
+        // Only convert to non-indexed if it's not already non-indexed
+        const bufferGeo = geometry.index ? geometry.toNonIndexed() : geometry;
         const position = bufferGeo.getAttribute("position");
 
         const triangleCount = position.count / 3;
@@ -237,7 +258,9 @@
 
     function createHeartShape() {
         const points = [];
-        const scale = 0.2;
+        // Scale based on screen width with increased base size
+        const scaleFactor = Math.min(window.innerWidth / 1280, 2.0); // Increased max scale from 1.5 to 2.0
+        const scale = 0.25 * scaleFactor; // Increased from 0.2 to 0.25
 
         for (let i = 0; i < PARTICLE_COUNT; i++) {
             const t = (i / PARTICLE_COUNT) * Math.PI * 2;
@@ -258,15 +281,17 @@
 
     function createInfinityShape() {
         const points = [];
-        const loops = 2; // how many times to repeat the loop
-        const scale = 2;
+        const loops = 2;
+        // Scale based on screen width with increased base size
+        const scaleFactor = Math.min(window.innerWidth / 1280, 2.0); // Increased max scale from 1.5 to 2.0
+        const scale = 2.5 * scaleFactor; // Increased from 2 to 2.5
 
         for (let i = 0; i < PARTICLE_COUNT; i++) {
             const t = (i / PARTICLE_COUNT) * Math.PI * 2 * loops;
 
             const x = scale * Math.sin(t);
             const y = scale * Math.sin(t) * Math.cos(t);
-            const z = Math.sin(t * 3) * 0.5; // add vertical wave for 3D depth
+            const z = Math.sin(t * 3) * 0.5;
 
             points.push(x, y, z);
         }
@@ -278,13 +303,17 @@
         const positions = new Float32Array(PARTICLE_COUNT * 3);
         const colors = new Float32Array(PARTICLE_COUNT * 3);
 
+        // Calculate scale factor based on screen width with increased base size
+        const scaleFactor = Math.min(window.innerWidth / 1280, 2.0); // Increased max scale from 1.5 to 2.0
+
         for (let i = 0; i < PARTICLE_COUNT; i++) {
             const i3 = i * 3;
 
-            // Random initial position in a 10x10x10 cube
-            positions[i3] = (Math.random() - 0.5) * 10;
-            positions[i3 + 1] = (Math.random() - 0.5) * 10;
-            positions[i3 + 2] = (Math.random() - 0.5) * 10;
+            // Random initial position in a scaled cube
+            const cubeSize = 12 * scaleFactor; // Increased from 10 to 12
+            positions[i3] = (Math.random() - 0.5) * cubeSize;
+            positions[i3 + 1] = (Math.random() - 0.5) * cubeSize;
+            positions[i3 + 2] = (Math.random() - 0.5) * cubeSize;
 
             // Alternate or random red/electric blue
             if (Math.random() < 0.5) {
@@ -314,8 +343,13 @@
         );
         particleGeometry.setDrawRange(0, PARTICLE_COUNT);
 
+        // Calculate particle size based on screen width
+        const baseParticleSize = 0.1;
+        const screenWidth = window.innerWidth;
+        const particleSize = Math.max(baseParticleSize * (screenWidth / 1920), 0.05); // Minimum size of 0.05
+
         const material = new THREE.PointsMaterial({
-            size: 0.1,
+            size: particleSize,
             vertexColors: true,
             transparent: true,
             opacity: 0.9,
@@ -425,9 +459,17 @@
     }
 
     function onWindowResize() {
+        // Recalculate particle count on resize
+        PARTICLE_COUNT = calculateParticleCount();
+        
+        // Update camera and renderer
         camera.aspect = window.innerWidth / window.innerHeight;
         camera.updateProjectionMatrix();
         renderer.setSize(window.innerWidth, window.innerHeight);
+        
+        // Recreate particle system with new count
+        scene.remove(particles);
+        createParticleSystem();
     }
 </script>
 

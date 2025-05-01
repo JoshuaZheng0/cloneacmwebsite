@@ -10,9 +10,24 @@
   <h1 style="color:white">About</h1>
   <h2 style="color:white">UMD ACM Chapter</h2>
   <p style="color:white">
-    We’re a student-run CS club building a community of coders, creators, and
+    We're a student-run CS club building a community of coders, creators, and
     problem-solvers.
   </p>
+
+  <div class="join-section">
+    <h2>Ready to Join?</h2>
+    <p>Join our community today and start your tech journey with us!</p>
+    <div class="join-buttons">
+      <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="join-button discord">
+        <img src="/assets/icons/discord-white-icon.svg" alt="Discord" class="join-icon" />
+        Join Our Discord
+      </a>
+      <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="join-button terplink">
+        <img src="/assets/icons/terplink-logo.svg" alt="Terplink" class="join-icon" />
+        Join on Terplink
+      </a>
+    </div>
+  </div>
 
   <p>
     <a
@@ -251,6 +266,79 @@
     .meetingtime {
       animation: slideInRight2 2s;
       font-size: 5vw;
+    }
+  }
+
+  .join-section {
+    background: linear-gradient(135deg, #ff4433, #ffd520);
+    padding: 2rem;
+    border-radius: 10px;
+    margin: 2rem 0;
+    text-align: center;
+    animation: slideInBottom 1.5s ease forwards;
+  }
+
+  .join-section h2 {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .join-section p {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .join-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .join-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-width: 200px;
+    justify-content: center;
+  }
+
+  .join-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  }
+
+  .join-button.discord {
+    background: #5865F2;
+    color: white;
+  }
+
+  .join-button.terplink {
+    background: #E13784;
+    color: white;
+  }
+
+  .join-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  @media (max-width: 600px) {
+    .join-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .join-button {
+      width: 100%;
+      max-width: 300px;
     }
   }
 </style>

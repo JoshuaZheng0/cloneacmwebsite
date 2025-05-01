@@ -3,6 +3,7 @@
     import ParticleMorph from "./ParticleMorph.svelte";
 
     export let handleEventClick;
+    export let navigate;
 
     let clickTarget = Math.floor(Math.random() * 5) + 3; // between 3 and 7
     let clicksLeft = clickTarget;
@@ -39,9 +40,9 @@
                 technology. Attend workshops, join projects, and collaborate
                 with peers to grow your skills and network.
             </p>
-            <button class="cta-button" on:click={() => handleEventClick()}
-                >Explore Workshops</button
-            >
+            <div class="navigation-links">
+                <button class="cta-button" on:click={() => navigate("about")}>Learn More About Us</button>
+            </div>
         </div>
     </section>
 
@@ -72,6 +73,8 @@
                 Build real-world skills in software development—whether it's
                 your first website or your next side project.
             </p>
+            <button class="cta-button" on:click={() => navigate("officers")}>Meet Our Leaders</button>
+            <button class="cta-button" on:click={() => navigate("alumni")}>See Our Alumni</button>
         </div>
     </section>
 
@@ -83,7 +86,7 @@
                 launchpad. Discover new fields, build your portfolio, and find
                 your people.
             </p>
-            <div style="display: flex; gap: 1rem; justify-content: center;">
+            <div class="navigation-links">
                 <a
                     href="https://terplink.umd.edu/organization/acm"
                     target="_blank"
@@ -586,6 +589,14 @@
         text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
     }
 
+    .navigation-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+        margin-top: 2rem;
+    }
+
     .cta-button {
         display: inline-block;
         padding: 1rem 2rem;
@@ -596,6 +607,8 @@
         font-weight: bold;
         transition: all 0.3s ease;
         box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        border: none;
+        cursor: pointer;
     }
 
     .cta-button:hover {
@@ -629,6 +642,17 @@
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); /* keep shadow */
             border-radius: 1rem;
             color: white;
+        }
+
+        .navigation-links {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .cta-button {
+            width: 100%;
+            max-width: 300px;
+            margin: 0.5rem 0;
         }
     }
 </style>

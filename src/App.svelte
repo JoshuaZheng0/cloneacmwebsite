@@ -11,6 +11,7 @@
 
     function navigate(page) {
         currentPage = page;
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function handleEventClick() {
@@ -50,7 +51,7 @@
 
 <div class="content">
     {#if currentPage === "home"}
-        <Home {handleEventClick} />
+        <Home {handleEventClick} {navigate} />
     {:else if currentPage === "about"}
         <About />
     {:else if currentPage === "cal"}

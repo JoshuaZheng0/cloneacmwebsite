@@ -185,7 +185,7 @@
 </div>
 
 <footer>
-    <p>&copy; 2024 ACM UMD Chapter</p>
+    <p>&copy; {new Date().getFullYear()} ACM UMD Chapter</p>
     <div class = "inner">
         <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="icon-container">
             <img src="/assets/icons/discord-white-icon.svg" alt="Discord Icon" class="icon" />

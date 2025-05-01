@@ -46,7 +46,7 @@
         description: 'Ben manages outreach and advertising for the club, expanding its reach and creating unique member opportunities.'
       },
       {
-        name: 'Pranav',
+        name: 'Pranav Kuppa',
         position: 'Officer',
         imageUrl: '/assets/profilePhotos/pranav.jpg', // Placeholder image
         description: 'Prenav leads outreach for ACM, connecting with professors, guest speakers, and companies to organize talks and workshops.'

@@ -5,6 +5,7 @@
     import OfficersPage from './OfficersPage.svelte';
     import Workshop from './Workshop.svelte';
     import Calendar from './Calendar.svelte';
+    import Alumni from './Alumni.svelte';
     
     let currentPage = 'home';
   
@@ -160,13 +161,14 @@
 <nav>
     <div class="logo">
         <img src="/assets/logo4.1.svg" alt="ACM Logo" class="logo" on:click={() => navigate('home')} />
-        <span class="logo-text">@UMD</span>
     </div>
     <div style="justify-content: center;">
+        <button class="button" on:click={() => navigate('home')}>Home</button>
         <button class="button" on:click={() => navigate('about')}>About</button>
         <button class="button" on:click={() => navigate('cal')}>Calendar</button>
         <button class="button" on:click={() => navigate('officers')}>Leadership</button>
         <button class="button" on:click={() => navigate('workshop')}>Workshops</button>
+        <button class="button" on:click={() => navigate('alumni')}>Alumni</button>
     </div>
 </nav>
 
@@ -181,6 +183,8 @@
         <Workshop shouldScroll={true}/>
     {:else if currentPage === 'officers'}
         <OfficersPage />
+    {:else if currentPage === 'alumni'}
+        <Alumni />
     {/if}
 </div>
 

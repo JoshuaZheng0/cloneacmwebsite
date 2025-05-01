@@ -21,6 +21,9 @@
   "dependencies": {
     "@portabletext/svelte": "^2.1.11",
     "@sanity/client": "^6.22.0",
-    "sirv-cli": "^2.0.0"
+    "@types/three": "^0.176.0",
+    "gsap": "^3.12.5",
+    "sirv-cli": "^2.0.0",
+    "three": "^0.160.0"
   }
 }

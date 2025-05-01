@@ -52,12 +52,6 @@
         description: 'Prenav leads outreach for ACM, connecting with professors, guest speakers, and companies to organize talks and workshops.'
       },
       {
-        name: 'Alvia',
-        position: 'Officer',
-        imageUrl: '/assets/profilePhotos/alvia.jpg', // Placeholder image
-        description: 'Alvia manages graphics and keeps ACM’s Instagram, YouTube, and LinkedIn updated with fresh content and posters.'
-      },
-      {
         name: 'Matthew M',
         position: 'Officer',
         imageUrl: '/assets/profilePhotos/mathew.jpg', // Placeholder image

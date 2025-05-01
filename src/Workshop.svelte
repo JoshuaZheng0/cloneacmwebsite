@@ -36,12 +36,11 @@
             description:
                 "In this hands-on workshop, you'll create your very own personalized AI voice assistant using Python, speech recognition, and tools like LM Studio. Learn how to make it listen, respond, automate tasks—and even customize its tone and personality! No experience needed, just bring your laptop.",
             imageUrl: "/assets/arvin.jpg",
-            githubLink: "",
+            githubLink: "https://docs.google.com/presentation/d/18U66ObsGOP1sXC3-V9Q7AuGWyVB2K_o3CYhiAhwGyIA/edit?usp=sharing",
             youtubeLink: "",
             location: "CSI 2117 @ UMD",
             zoomLink: "",
-            rsvpLink:
-                "https://docs.google.com/presentation/d/18U66ObsGOP1sXC3-V9Q7AuGWyVB2K_o3CYhiAhwGyIA/edit?usp=sharing",
+            rsvpLink: "",
             timestamp: new Date("2025-04-08T18:00:00").getTime(),
             category: "Workshop",
             difficulty: "Medium",

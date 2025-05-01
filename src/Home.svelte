@@ -212,7 +212,7 @@
                   text-align: left;
                 "
                 >
-                    Join professor Alan Sussman's talk on November 12th, 2024
+                    Want to join us this year? Check out upcoming events »
                 </button>
             </li>
             <li>
@@ -418,36 +418,31 @@
         background-color: rgba(255, 255, 255, 0.05);
     }
 
-    
-
-
-
     .easter-egg-button2 {
-    padding: 0.3rem 0.6rem;
-    border: none;
-    border-radius: 6px;
-    background-color: #ffd520;
-    color: #000;
-    font-size: 0.9rem;
-    cursor: pointer;
-    font-weight: bold;
-    transition: all 0.2s ease;
-}
+        padding: 0.3rem 0.6rem;
+        border: none;
+        border-radius: 6px;
+        background-color: #ffd520;
+        color: #000;
+        font-size: 0.9rem;
+        cursor: pointer;
+        font-weight: bold;
+        transition: all 0.2s ease;
+    }
 
-.easter-egg-button2:hover {
-    background-color: #ffec70;
-    transform: scale(1.05);
-}
+    .easter-egg-button2:hover {
+        background-color: #ffec70;
+        transform: scale(1.05);
+    }
 
-.easter-egg-reveal {
-    font-size: 0.9rem;
-    color: #fff;
-    background: rgba(255, 255, 255, 0.15);
-    padding: 0.5rem;
-    border-radius: 6px;
-    display: inline-block;
-}
-
+    .easter-egg-reveal {
+        font-size: 0.9rem;
+        color: #fff;
+        background: rgba(255, 255, 255, 0.15);
+        padding: 0.5rem;
+        border-radius: 6px;
+        display: inline-block;
+    }
 
     @keyframes popIn {
         0% {
@@ -563,8 +558,9 @@
         color: white;
         padding: 2rem;
         border-radius: 1rem;
+        backdrop-filter: blur(10px);
         box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
-        border: 1px solid rgba(255, 91, 91, 0.8);
+        border: 1px solid rgba(255, 0, 0, 0.8);
         background-color: transparent;
     }
 
@@ -623,6 +619,16 @@
         .content {
             padding: 1.5rem;
             margin: 1rem;
+            background-color: rgba(
+                0,
+                0,
+                0,
+                0.4
+            ); /* semi-transparent dark background */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3); /* keep shadow */
+            border-radius: 1rem;
+            color: white;
         }
     }
 </style>

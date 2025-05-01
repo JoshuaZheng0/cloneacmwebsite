@@ -1,182 +1,56 @@
 <script>
-    import { onMount } from 'svelte';
+    import { onMount } from "svelte";
 
     let alumni = [
-        // {
-        //     name: "John Doe",
-        //     graduationYear: 2023,
-        //     currentPosition: "Software Engineer at Google",
-        //     imageUrl: "/assets/profilePhotos/default.jpg",
-        //     description: "Former ACM President who led several successful workshops and events.",
-        //     tags: ["Leadership", "Web Development"]
-        // },
-        // // Add more alumni entries here
+        {
+            name: "Ishan Kar",
+            graduationYear: 2025,
+            position: "President 2024-2025",
+            imageUrl: "/assets/profilePhotos/ishan_profile.png",
+            description: "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
+            tags: ["Leadership", "Software Engineering"],
+            currentPosition: "Software Engineer Intern at Amazon"
+        },
     ];
 
-    let searchQuery = '';
-    let selectedYear = 'all';
-    let selectedTag = 'all';
+    let searchQuery = "";
+    let selectedYear = "all";
+    let selectedTag = "all";
 
-    $: filteredAlumni = alumni.filter(person => {
-        const matchesSearch = person.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                            person.currentPosition.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                            person.description.toLowerCase().includes(searchQuery.toLowerCase());
-        
-        const matchesYear = selectedYear === 'all' || person.graduationYear.toString() === selectedYear;
-        
-        const matchesTag = selectedTag === 'all' || person.tags.includes(selectedTag);
-        
+    $: uniqueYears = [...new Set(alumni.map(person => person.graduationYear))].sort((a, b) => a - b);
+    $: uniqueTags = [...new Set(alumni.flatMap(person => person.tags))].sort();
+
+    $: filteredAlumni = alumni.filter((person) => {
+        const matchesSearch =
+            person.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+            person.currentPosition.toLowerCase().includes(searchQuery.toLowerCase()) ||
+            person.description.toLowerCase().includes(searchQuery.toLowerCase());
+
+        const matchesYear =
+            selectedYear === "all" ||
+            person.graduationYear === parseInt(selectedYear);
+
+        const matchesTag =
+            selectedTag === "all" || person.tags.includes(selectedTag);
+
         return matchesSearch && matchesYear && matchesTag;
     });
-
-    $: uniqueYears = [...new Set(alumni.map(person => person.graduationYear))].sort((a, b) => b - a);
-    $: uniqueTags = [...new Set(alumni.flatMap(person => person.tags))].sort();
 </script>
-
-<style>
-    .alumni-container {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 2rem;
-        background: linear-gradient(135deg, #1a1a1a, #333333);
-        min-height: 100vh;
-    }
-
-    .alumni-header {
-        text-align: center;
-        margin-bottom: 2rem;
-        color: #FF4433;
-    }
-
-    .alumni-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-        gap: 2rem;
-        width: 100%;
-        max-width: 1200px;
-    }
-
-    .alumni-card {
-        background: rgba(255, 255, 255, 0.1);
-        border-radius: 15px;
-        padding: 1.5rem;
-        transition: transform 0.3s ease;
-        color: white;
-    }
-
-    .alumni-card:hover {
-        transform: translateY(-5px);
-    }
-
-    .alumni-image {
-        width: 100px;
-        height: 100px;
-        border-radius: 50%;
-        object-fit: cover;
-        margin-bottom: 1rem;
-    }
-
-    .alumni-name {
-        font-size: 1.5rem;
-        margin-bottom: 0.5rem;
-        color: #FF4433;
-    }
-
-    .alumni-position {
-        font-size: 1rem;
-        margin-bottom: 0.5rem;
-        color: #FFD520;
-    }
-
-    .alumni-year {
-        font-size: 0.9rem;
-        color: #888;
-        margin-bottom: 1rem;
-    }
-
-    .alumni-description {
-        font-size: 0.9rem;
-        line-height: 1.5;
-    }
-
-    @media (max-width: 600px) {
-        .alumni-grid {
-            grid-template-columns: 1fr;
-        }
-        
-        .alumni-container {
-            padding: 1rem;
-        }
-    }
-
-    .search-container {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1rem;
-        justify-content: center;
-        margin-bottom: 2rem;
-        width: 100%;
-        max-width: 800px;
-    }
-
-    .search-input {
-        padding: 0.5rem 1rem;
-        border: none;
-        border-radius: 5px;
-        background: rgba(255, 255, 255, 0.1);
-        color: white;
-        width: 100%;
-        max-width: 300px;
-    }
-
-    .filter-select {
-        padding: 0.5rem 1rem;
-        border: none;
-        border-radius: 5px;
-        background: rgba(255, 255, 255, 0.1);
-        color: white;
-        cursor: pointer;
-    }
-
-    .filter-select option {
-        background: #333;
-        color: white;
-    }
-
-    .no-results {
-        text-align: center;
-        color: #FF4433;
-        margin: 2rem 0;
-    }
-
-    .tag-container {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin-top: 1rem;
-    }
-
-    .tag {
-        background: rgba(255, 68, 51, 0.2);
-        color: #FF4433;
-        padding: 0.25rem 0.5rem;
-        border-radius: 15px;
-        font-size: 0.8rem;
-    }
-</style>
 
 <div class="alumni-container">
     <div class="alumni-header">
         <h1>ACM UMD Alumni</h1>
-        <p>Meet our distinguished alumni who have gone on to make significant contributions in the tech industry</p>
+        <p>
+            Meet our distinguished alumni who have gone on to make significant
+            contributions in the tech industry
+        </p>
     </div>
 
     <div class="search-container">
-        <input 
-            type="text" 
-            bind:value={searchQuery} 
-            placeholder="Search alumni..." 
+        <input
+            type="text"
+            bind:value={searchQuery}
+            placeholder="Search alumni..."
             class="search-input"
         />
         <select bind:value={selectedYear} class="filter-select">
@@ -202,7 +76,11 @@
         <div class="alumni-grid">
             {#each filteredAlumni as person}
                 <div class="alumni-card">
-                    <img src={person.imageUrl} alt={person.name} class="alumni-image" />
+                    <img
+                        src={person.imageUrl}
+                        alt={person.name}
+                        class="alumni-image"
+                    />
                     <h2 class="alumni-name">{person.name}</h2>
                     <p class="alumni-position">{person.currentPosition}</p>
                     <p class="alumni-year">Class of {person.graduationYear}</p>
@@ -216,4 +94,217 @@
             {/each}
         </div>
     {/if}
-</div> 
+</div>
+
+<style>
+    .alumni-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem;
+        background: linear-gradient(135deg, #1a1a1a, #333333);
+        min-height: 100vh;
+        color: white;
+    }
+
+    .alumni-header {
+        text-align: center;
+        margin-bottom: 2rem;
+        color: #ff4433;
+        animation: fadeIn 1s ease-in;
+    }
+
+    .alumni-header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .alumni-header p {
+        font-size: 1.2rem;
+        color: #e0e0e0;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    .alumni-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 2rem;
+        width: 100%;
+        max-width: 1200px;
+        padding: 1rem;
+    }
+
+    .alumni-card {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 15px;
+        padding: 1.5rem;
+        transition: all 0.3s ease;
+        color: white;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .alumni-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        border-color: rgba(255, 68, 51, 0.3);
+    }
+
+    .alumni-image {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 0 auto 1rem;
+        display: block;
+        border: 3px solid #ff4433;
+    }
+
+    .alumni-name {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: #ff4433;
+        text-align: center;
+    }
+
+    .alumni-position {
+        font-size: 1.1rem;
+        margin-bottom: 0.5rem;
+        color: #ffd520;
+        text-align: center;
+    }
+
+    .alumni-year {
+        font-size: 0.9rem;
+        color: #888;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+
+    .alumni-description {
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+        color: #e0e0e0;
+    }
+
+    .tag-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        justify-content: center;
+    }
+
+    .tag {
+        background: rgba(255, 68, 51, 0.2);
+        color: #ff4433;
+        padding: 0.25rem 0.75rem;
+        border-radius: 15px;
+        font-size: 0.8rem;
+        transition: all 0.3s ease;
+    }
+
+    .tag:hover {
+        background: rgba(255, 68, 51, 0.3);
+        transform: scale(1.05);
+    }
+
+    .search-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+        margin-bottom: 2rem;
+        width: 100%;
+        max-width: 800px;
+        animation: fadeIn 1s ease-in;
+    }
+
+    .search-input {
+        padding: 0.75rem 1.25rem;
+        border: none;
+        border-radius: 25px;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        width: 100%;
+        max-width: 300px;
+        transition: all 0.3s ease;
+    }
+
+    .search-input:focus {
+        outline: none;
+        background: rgba(255, 255, 255, 0.15);
+        box-shadow: 0 0 10px rgba(255, 68, 51, 0.2);
+    }
+
+    .filter-select {
+        padding: 0.75rem 1.25rem;
+        border: none;
+        border-radius: 25px;
+        background: rgba(255, 255, 255, 0.1);
+        color: white;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .filter-select:focus {
+        outline: none;
+        background: rgba(255, 255, 255, 0.15);
+        box-shadow: 0 0 10px rgba(255, 68, 51, 0.2);
+    }
+
+    .filter-select option {
+        background: #333;
+        color: white;
+    }
+
+    .no-results {
+        text-align: center;
+        color: #ff4433;
+        margin: 2rem 0;
+        animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .alumni-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .alumni-container {
+            padding: 1rem;
+        }
+
+        .alumni-header h1 {
+            font-size: 2rem;
+        }
+
+        .alumni-header p {
+            font-size: 1rem;
+        }
+
+        .search-container {
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .search-input,
+        .filter-select {
+            width: 100%;
+            max-width: none;
+        }
+    }
+</style>

@@ -8,8 +8,17 @@
             position: "President 2024-2025",
             imageUrl: "/assets/profilePhotos/ishan_profile.png",
             description: "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
-            tags: ["Leadership", "Software Engineering"],
+            tags: ["President", "Software Engineering"],
             currentPosition: "Software Engineer Intern at Amazon"
+        },
+        {
+            name: "Azwa Bajwah",
+            graduationYear: 2026,
+            position: "Treasurer 2024-2025",
+            imageUrl: "/assets/profilePhotos/azwa.jpg",
+            description: "Azwa is interested in the research and application of statistical and ML methods in computational biology and computer vision. At ACM, she led funding and finances as treasurer. She plans to continue her education in computer science and mathematics.",
+            tags: ["Treasurer", "Software Engineering"],
+            currentPosition: "Student at University of Maryland"
         },
     ];
 

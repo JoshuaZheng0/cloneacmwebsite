@@ -32,13 +32,6 @@
         " focused on supporting chapter initiatives, fostering collaboration, and contributing to the success of projects and events.",
     },
     {
-      name: "Azwa",
-      position: "Treasurer",
-      imageUrl: "/assets/profilePhotos/azwa.jpg", // Placeholder image
-      description:
-        "ACM Treasurer at UMD, manages funds, fundraisers, and SGA coordination, ensuring financial support for chapter growth.",
-    },
-    {
       name: "Mihir Talati",
       position: "Officer",
       imageUrl: "/assets/profilePhotos/mihir.jpg", // Placeholder image
@@ -61,10 +54,10 @@
     },
     {
       name: "Matthew M",
-      position: "Outreach Officer",
+      position: "Lead Mentor",
       imageUrl: "/assets/profilePhotos/mathew.jpg", // Placeholder image
       description:
-        "Mathew manages graphics and keeps ACM’s Instagram, YouTube, and LinkedIn updated with fresh content and posters.",
+        "Mathew leads ACM’s graphics and social media, explores AI and its applications, and will head our mentorship program",
     },
     {
       name: "Larry Herman",

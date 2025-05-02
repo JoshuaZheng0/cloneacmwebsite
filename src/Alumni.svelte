@@ -5,20 +5,36 @@
         {
             name: "Ishan Kar",
             graduationYear: 2025,
-            position: "President 2024-2025",
+            position: "Former President 2024-2025",
             imageUrl: "/assets/profilePhotos/ishan_profile.png",
-            description: "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
-            tags: ["President", "Software Engineering"],
-            currentPosition: "Software Engineer Intern at Amazon"
+            description:
+                "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
+            tags: ["Former President", "Software Engineering"],
+            currentPosition: "Software Engineer Intern at Amazon",
         },
         {
             name: "Azwa Bajwah",
             graduationYear: 2026,
-            position: "Treasurer 2024-2025",
+            position: "Former Treasurer",
             imageUrl: "/assets/profilePhotos/azwa.jpg",
-            description: "Azwa is interested in the research and application of statistical and ML methods in computational biology and computer vision. At ACM, she led funding and finances as treasurer. She plans to continue her education in computer science and mathematics.",
-            tags: ["Treasurer", "Software Engineering"],
-            currentPosition: "Student at University of Maryland"
+            description:
+                "Azwa is interested in the research and application of statistical and ML methods in computational biology and computer vision. At ACM, she led funding and finances as treasurer. She plans to continue her education in computer science and mathematics.",
+            tags: ["Former Treasurer", "Software Engineering"],
+            currentPosition: "Student at University of Maryland",
+        },
+        {
+            name: "Ashan Panduwawala",
+            graduationYear: 2020,
+            position: "Former Vice President",
+            imageUrl: "/assets/alumni/ashan.jfif",
+            description:
+                "Hi, I'm Ashan! As a Software Engineer at Amazon, I've built a variety of systems ranging from Amazon Games' checkout system to hiring platforms that handle 3 million+ employees.",
+            tags: [
+                "Former Vice President",
+                "Fullstack Engineer",
+                "Software Engineering",
+            ],
+            currentPosition: "Software Development Engineer II at Amazon",
         },
     ];
 
@@ -26,24 +42,34 @@
     let selectedYear = "all";
     let selectedTag = "all";
 
-    $: uniqueYears = [...new Set(alumni.map(person => person.graduationYear))].sort((a, b) => a - b);
-    $: uniqueTags = [...new Set(alumni.flatMap(person => person.tags))].sort();
+    $: uniqueYears = [
+        ...new Set(alumni.map((person) => person.graduationYear)),
+    ].sort((a, b) => a - b);
+    $: uniqueTags = [
+        ...new Set(alumni.flatMap((person) => person.tags)),
+    ].sort();
 
-    $: filteredAlumni = alumni.filter((person) => {
-        const matchesSearch =
-            person.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-            person.currentPosition.toLowerCase().includes(searchQuery.toLowerCase()) ||
-            person.description.toLowerCase().includes(searchQuery.toLowerCase());
+    $: filteredAlumni = alumni
+        .filter((person) => {
+            const matchesSearch =
+                person.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                person.currentPosition
+                    .toLowerCase()
+                    .includes(searchQuery.toLowerCase()) ||
+                person.description
+                    .toLowerCase()
+                    .includes(searchQuery.toLowerCase());
 
-        const matchesYear =
-            selectedYear === "all" ||
-            person.graduationYear === parseInt(selectedYear);
+            const matchesYear =
+                selectedYear === "all" ||
+                person.graduationYear === parseInt(selectedYear);
 
-        const matchesTag =
-            selectedTag === "all" || person.tags.includes(selectedTag);
+            const matchesTag =
+                selectedTag === "all" || person.tags.includes(selectedTag);
 
-        return matchesSearch && matchesYear && matchesTag;
-    });
+            return matchesSearch && matchesYear && matchesTag;
+        })
+        .sort((a, b) => a.name.localeCompare(b.name));
 </script>
 
 <div class="alumni-container">

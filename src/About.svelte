@@ -18,14 +18,18 @@
     <h2>Ready to Join?</h2>
     <p>Join our community today and start your tech journey with us!</p>
     <div class="join-buttons">
-      <a href="https://discord.com/invite/4HkYzUpN67" target="_blank" class="join-button discord">
+      <button
+        on:click={() => navigate("discord")}
+        class="join-button discord">
         <img src="/assets/icons/discord-white-icon.svg" alt="Discord" class="join-icon" />
         Join Our Discord
-      </a>
-      <a href="https://terplink.umd.edu/organization/acm" target="_blank" class="join-button terplink">
+      </button>
+      <button
+        on:click={() => navigate("terplink")}
+        class="join-button terplink">
         <img src="/assets/icons/terplink-logo.svg" alt="Terplink" class="join-icon" />
         Join on Terplink
-      </a>
+      </button>
     </div>
   </div>
 

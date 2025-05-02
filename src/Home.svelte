@@ -87,15 +87,13 @@
                 your people.
             </p>
             <div class="navigation-links">
-                <a
-                    href="https://terplink.umd.edu/organization/acm"
-                    target="_blank"
-                    class="cta-button">Join ACM</a
+                <button
+                    on:click={() => navigate("join")}
+                    class="cta-button">Join ACM</button
                 >
-                <a
-                    href="https://discord.com/invite/4HkYzUpN67"
-                    target="_blank"
-                    class="cta-button">Reach Out</a
+                <button
+                    on:click={() => navigate("contact")}
+                    class="cta-button">Reach Out</button
                 >
             </div>
         </div>

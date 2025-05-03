@@ -15,6 +15,21 @@
 
     let workshops = [
         {
+            title: "ACM Ice Cream Social + New Officer Applications!",
+            date: "May 13th @ 6:00 PM",
+            description: "Join us for our final event of the semester—featuring Maryland Dairy ice cream (yes, the good stuff 😋) and applications for next year's open officer positions:💰 Treasurer🌐 Web Developer📣 Outreach Officer. We'll also be recognizing the hard work of our current team and giving a special shoutout to our graduating officers 🎓 Whether you're looking to get more involved or just want to hang out before summer—come by!",
+            imageUrl: "",
+            githubLink: "",
+            youtubeLink: "",
+            location: "IRB ROOF @ UMD",
+            zoomLink: "",
+            rsvpLink: "https://docs.google.com/forms/d/e/1FAIpQLSeotFIxk93phpG-5EBPJc4r2NBTuXJjwe8jJcFeEaUX79e8gQ/viewform?usp=dialog",
+            timestamp: new Date("2025-05-13T18:00:00-04:00").getTime(),
+            category: "Social",
+            difficulty: "Beginner",
+            semester: "Spring 2024",
+        },
+        {
             title: "The State & Future of Quantum",
             date: "April 29th @ 6:00 PM",
             description:

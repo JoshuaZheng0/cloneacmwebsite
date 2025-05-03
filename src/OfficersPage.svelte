@@ -20,7 +20,7 @@
     {
       name: "Zephyriah Spaar",
       position: "Vice President",
-      imageUrl: "/assets/profilePhotos/Screenshot 2024-09-24 022100.png", // Placeholder image
+      imageUrl: "/assets/profilePhotos/zj.jpg", // Placeholder image
       description:
         "Zephyriah focuses on creating opportunities for members to grow in the computing field.",
     },

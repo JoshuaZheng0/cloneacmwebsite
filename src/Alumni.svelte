@@ -26,7 +26,7 @@
             name: "Ashan Panduwawala",
             graduationYear: 2020,
             position: "Former Vice President",
-            imageUrl: "/assets/alumni/ashan.jfif",
+            imageUrl: "/assets/alumni/ashan.jpg",
             description:
                 "Hi, I'm Ashan! As a Software Engineer at Amazon, I've built a variety of systems ranging from Amazon Games' checkout system to hiring platforms that handle 3 million+ employees.",
             tags: [

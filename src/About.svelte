@@ -319,13 +319,6 @@
   }
 
 
-  .meetingtime {
-    animation: slideInRight 2s;
-    color: #ffd520;
-    text-decoration: none;
-    font-size: 40px;
-  }
-
 
   .about-container {
     animation: slideInBottom 0.5s ease forwards;
@@ -371,16 +364,6 @@
     margin-bottom: 20px;
   }
 
-
-  ul {
-    list-style-type: none;
-    padding: 0;
-  }
-
-
-  ul li {
-    margin: 5px 0;
-  }
 
 
   p {
@@ -464,12 +447,6 @@
   }
 
 
-  @media only screen and (max-width: 600px) {
-    .meetingtime {
-      animation: slideInRight2 2s;
-      font-size: 5vw;
-    }
-  }
 
 
   .join-section {

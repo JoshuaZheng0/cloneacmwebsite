@@ -104,7 +104,13 @@
 
         {#if imageUrl && isExpanded}
             <div class="image-container">
-                <img src={imageUrl} alt="{title}" class="workshop-image" />
+                <img 
+                    src={imageUrl} 
+                    alt="{title}" 
+                    class="workshop-image" 
+                    loading="lazy"
+                    decoding="async"
+                />
             </div>
         {/if}
     </div>

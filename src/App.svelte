@@ -219,13 +219,6 @@
         font-family: "Quicksand", sans-serif;
     }
 
-    .logo-text {
-        color: #ff4433;
-        background: none;
-        border: none;
-        font-size: 7vw;
-    }
-
     .button:hover {
         text-decoration: underline;
     }
@@ -287,12 +280,6 @@
     @media only screen and (max-width: 600px) {
         :global(body) {
             overflow-x: hidden;
-        }
-        .logo-text {
-            color: #ff4433;
-            background: none;
-            border: none;
-            font-size: 15vw;
         }
         .icon {
             max-width: 40px; /* Adjust the icon size */

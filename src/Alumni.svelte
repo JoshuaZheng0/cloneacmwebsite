@@ -115,6 +115,8 @@
                         src={person.imageUrl}
                         alt={person.name}
                         class="alumni-image"
+                        loading="lazy"
+                        decoding="async"
                     />
                     <h2 class="alumni-name">{person.name}</h2>
                     <p class="alumni-position">{person.currentPosition}</p>

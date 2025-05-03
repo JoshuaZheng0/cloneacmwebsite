@@ -706,18 +706,30 @@
 
 
   @media (max-width: 768px) {
-    .calendar-iframe-container {
-      height: 400px;
-    }
-   
-    .calendar-view-toggle {
+    .calendar-event {
       flex-direction: column;
-      align-items: center;
+      gap: 1rem;
+      padding: 0.75rem;
     }
-   
-    .view-button {
+
+    .event-date {
+      flex-direction: row;
+      justify-content: space-between;
+      min-width: auto;
+      width: calc(100% - 1.5rem);
+      margin-right: 0;
+      padding: 0.5rem 0.75rem;
+      box-sizing: border-box;
+    }
+
+    .event-day, .event-date-full, .event-time {
+      margin: 0;
+      font-size: 0.9rem;
+    }
+
+    .event-details {
       width: 100%;
-      max-width: 200px;
+      padding: 0 0.25rem;
     }
   }
 

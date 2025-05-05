@@ -6,7 +6,7 @@
             name: "Ishan Kar",
             graduationYear: 2025,
             position: "Former President 2024-2025",
-            imageUrl: "/assets/profilePhotos/ishan_profile.png",
+            imageUrl: "/assets/alumni/ishan_profile.png",
             description:
                 "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
             tags: ["Former President", "Software Engineering"],
@@ -16,7 +16,7 @@
             name: "Azwa Bajwah",
             graduationYear: 2026,
             position: "Former Treasurer",
-            imageUrl: "/assets/profilePhotos/azwa.jpg",
+            imageUrl: "/assets/alumni/azwa.jpg",
             description:
                 "Azwa is interested in the research and application of statistical and ML methods in computational biology and computer vision. At ACM, she led funding and finances as treasurer. She plans to continue her education in computer science and mathematics.",
             tags: ["Former Treasurer", "Software Engineering"],
@@ -35,6 +35,30 @@
                 "Software Engineering",
             ],
             currentPosition: "Software Development Engineer II at Amazon",
+        },
+        {
+            name: "Pete Smith", // Replace with full name if available
+            graduationYear: 2025,
+            position: "Member",
+            imageUrl: "/assets/alumni/pete.jpg", // Update filename if needed
+            description:
+                "Pete has a multidisciplinary background and is passionate about using computing resources in support of digital humanities research. Pete's primary technical interests include data engineering and data analysis, with a focus on graph networks that model complex relationships between data.",
+            tags: ["Data Engineering", "Former Member"],
+            currentPosition:
+                "Grad Student at UMD (History & Library Science M.A.)",
+        },
+        {
+            name: "Kevin Hyekang Joo",
+            graduationYear: 2023, // latest degree year (MS)
+            position: "Former President, Vice President, and Secretary",
+            imageUrl: "/assets/alumni/kevin.jpg", // Adjust filename if needed
+            description:
+                "Kevin Hyekang Joo is a Ph.D. student in Computer Science at USC and an AI researcher at the USC Institute for Creative Technologies. His work focuses on human communication, affective computing, and multimodal video understanding. He’s happy to offer advice on AI research or Ph.D. programs — reach out at khjoo@usc.edu!",
+            tags: [
+                "Former President"
+            ],
+            currentPosition:
+                "Ph.D. Student at the USC",
         },
     ];
 

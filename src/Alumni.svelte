@@ -53,12 +53,22 @@
             position: "Former President, Vice President, and Secretary",
             imageUrl: "/assets/alumni/kevin.jpg", // Adjust filename if needed
             description:
-                "Kevin Hyekang Joo is a Ph.D. student in Computer Science at USC and an AI researcher at the USC Institute for Creative Technologies. His work focuses on human communication, affective computing, and multimodal video understanding. He’s happy to offer advice on AI research or Ph.D. programs — reach out at khjoo@usc.edu!",
+                "Kevin Hyekang Joo is a Ph.D. student in Computer Science at USC and an AI researcher at the USC Institute for Creative Technologies. His work focuses on human communication, affective computing, and multimodal video understanding. He's happy to offer advice on AI research or Ph.D. programs — reach out at khjoo@usc.edu!",
             tags: [
                 "Former President"
             ],
             currentPosition:
                 "Ph.D. Student at the USC",
+        },
+        {
+            name: "Arjun Aggarwal",
+            graduationYear: 2025,
+            position: "General Member",
+            imageUrl: "/assets/alumni/arjun.png",
+            description:
+                "Focused on building high‑throughput data pipelines and information‑retrieval systems that bridge classroom content and production‑grade software. He will join Google in August 2025 as a Software Engineer within the YouTube product area.",
+            tags: ["Software Engineering", "Former Member"],
+            currentPosition: "Software Engineer at Google",
         },
     ];
 

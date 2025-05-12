@@ -70,6 +70,16 @@
             tags: ["Software Engineering", "Former Member"],
             currentPosition: "Software Engineer at Google",
         },
+        {
+            name: "Krishan Panduwawala",
+            graduationYear: 2020,
+            position: "Vice Chair",
+            imageUrl: "/assets/alumni/krishan.png",
+            description:
+                "Hi! I'm Krishan and I studied CS back in the day and now work as a engineer at Amazon (Game Studios) over in Seattle.",
+            tags: ["AWS", "Full Stack", "Game Development"],
+            currentPosition: "Software Development Engineer II at Amazon",
+        },
     ];
 
     let searchQuery = "";

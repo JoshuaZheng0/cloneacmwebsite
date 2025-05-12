@@ -133,13 +133,13 @@
     <p>Join our community today and start your tech journey with us!</p>
     <div class="join-buttons">
       <button
-        on:click={() => navigate("discord")}
+        on:click={() => window.location.href = "https://discord.com/invite/4HkYzUpN67"}
         class="join-button discord">
         <img src="/assets/icons/discord-white-icon.svg" alt="Discord" class="join-icon" />
         Join Our Discord
       </button>
       <button
-        on:click={() => navigate("terplink")}
+        on:click={() => window.location.href = "https://terplink.umd.edu/organization/acm"}
         class="join-button terplink">
         <img src="/assets/icons/terplink-logo.svg" alt="Terplink" class="join-icon" />
         Join on Terplink

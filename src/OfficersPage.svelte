@@ -64,7 +64,7 @@
       position: "Advisor",
       imageUrl: "/assets/profilePhotos/larry.jpg", // Placeholder image
       description:
-        "Larry is a professor and advisor at UMD, guiding students towards excellence in computing.",
+        "Larry is an instructor and advisor at UMD, guiding students towards excellence in computing.",
     },
   ];
   let eggRevealed = false;

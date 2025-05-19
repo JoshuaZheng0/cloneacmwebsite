@@ -18,7 +18,7 @@
             title: "ACM Ice Cream Social + New Officer Applications!",
             date: "May 13th @ 6:00 PM",
             description: "Join us for our final event of the semester—featuring Maryland Dairy ice cream (yes, the good stuff 😋) and applications for next year's open officer positions:💰 Treasurer🌐 Web Developer📣 Outreach Officer. We'll also be recognizing the hard work of our current team and giving a special shoutout to our graduating officers 🎓 Whether you're looking to get more involved or just want to hang out before summer—come by!",
-            imageUrl: "",
+            imageUrl: "/assets/icecream.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "IRB ROOF @ UMD",

@@ -8,7 +8,7 @@
             position: "Secretary",
             imageUrl: "/assets/alumni/rohan.jpg",
             description:
-                "Rohan is a former Secretary for ACM that is now a Backend Software Engineer working with data and AI.",
+                "Rohan is a former Secretary for ACM who played a key role in organizing events and fostering community engagement within the club. He is now a Backend Software Engineer, specializing in building robust systems that integrate data and AI technologies. With a strong foundation in backend development and a keen interest in analytics, Rohan focuses on creating scalable solutions that leverage the power of artificial intelligence.",
             tags: ["Backend Developer", "Data and Analytics", "AI Integration"],
             currentPosition: "Software Engineer",
         },

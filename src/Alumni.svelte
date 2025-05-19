@@ -3,6 +3,16 @@
 
     let alumni = [
         {
+            name: "Rohan Awasthi",
+            graduationYear: 2024,
+            position: "Secretary",
+            imageUrl: "/assets/alumni/rohan.jpg",
+            description:
+                "Rohan is a former Secretary for ACM that is now a Backend Software Engineer working with data and AI.",
+            tags: ["Backend Developer", "Data and Analytics", "AI Integration"],
+            currentPosition: "Software Engineer",
+        },
+        {
             name: "Ishan Kar",
             graduationYear: 2025,
             position: "Former President 2024-2025",

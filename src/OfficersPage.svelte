@@ -67,8 +67,8 @@
         "Nana handles ACM’s money so the rest of us don’t accidentally spend it all on pizza. She manages the club’s budget, coordinates funding requests with the CS department, and ensures our finances stay organized and on track.",
     },
     {
-      name: "Mario",
-      position: "Advisor",
+      name: "Mario Kalpakis",
+      position: "Outreach",
       imageUrl: "/assets/officers/marios.png", // Placeholder image
       description:
         "Marios is focused on building a strong community of CS undergrads.",
@@ -79,6 +79,13 @@
       imageUrl: "/assets/officers/trevor.jpg", // Placeholder image
       description:
         "Trevor loves learning about anything CS, physics, or math related.",
+    },
+    {
+      name: "Ishan Kar",
+      graduationYear: 2025,
+      position: "Officer",
+      imageUrl: "/assets/officers/ishan_profile.png",
+      description: "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
     },
     {
       name: "Larry Herman",

@@ -18,7 +18,7 @@
             title: "ACM Ice Cream Social + New Officer Applications!",
             date: "May 13th @ 6:00 PM",
             description: "Join us for our final event of the semester—featuring Maryland Dairy ice cream (yes, the good stuff 😋) and applications for next year's open officer positions:💰 Treasurer🌐 Web Developer📣 Outreach Officer. We'll also be recognizing the hard work of our current team and giving a special shoutout to our graduating officers 🎓 Whether you're looking to get more involved or just want to hang out before summer—come by!",
-            imageUrl: "/assets/icecream.jpg",
+            imageUrl: "/assets/meetings/icecream.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "IRB ROOF @ UMD",
@@ -34,7 +34,7 @@
             date: "April 29th @ 6:00 PM",
             description:
                 "Curious about quantum computing? Join Dr. Mark Jackson, Senior Quantum Evangelist at Quantinuum, as he breaks down the core ideas, impact, and future of this game-changing technology. Open to all—whether you're into physics, software, entrepreneurship, or just want to learn something new.",
-            imageUrl: "/assets/Mark Jackson.jpg",
+            imageUrl: "/assets/meetings/Mark Jackson.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "Iribe 0318 @ UMD",
@@ -50,7 +50,7 @@
             date: "April 8th @ 6:00 PM",
             description:
                 "In this hands-on workshop, you'll create your very own personalized AI voice assistant using Python, speech recognition, and tools like LM Studio. Learn how to make it listen, respond, automate tasks—and even customize its tone and personality! No experience needed, just bring your laptop.",
-            imageUrl: "/assets/arvin.jpg",
+            imageUrl: "/assets/meetings/arvin.jpg",
             githubLink: "https://docs.google.com/presentation/d/18U66ObsGOP1sXC3-V9Q7AuGWyVB2K_o3CYhiAhwGyIA/edit?usp=sharing",
             youtubeLink: "",
             location: "CSI 2117 @ UMD",
@@ -66,7 +66,7 @@
             date: "March 10th @ 6:00 PM",
             description:
                 "Want to build a website but have no coding experience? Join our beginner-friendly workshop to create and customize your own site with easy-to-use tools. Just bring your laptop!",
-            imageUrl: "/assets/meet.jpg",
+            imageUrl: "/assets/meetings/meet.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "IRB 5105 @ Iribe",
@@ -82,7 +82,7 @@
             date: "Feb. 24th @ 6:00 PM",
             description:
                 "Join Sandia National Labs for a Tech Talk on cutting-edge research in national security, energy, and scientific computing. Hear from experts shaping the future of innovation!",
-            imageUrl: "/assets/SNL.png",
+            imageUrl: "/assets/meetings/SNL.png",
             githubLink: "",
             youtubeLink: "",
             location: "IRB 0324 Antonov Auditorium @ Iribe",
@@ -98,7 +98,7 @@
             date: "November 12th @ 6:00 PM - 7:00 PM",
             description:
                 "Join us on Tuesday as Dr. Alan Sussman dives into his research in High performance Computing and Systems. Students will have a chance to engage in an in depth Q & A session on CS dept research and how they can get involved!",
-            imageUrl: "/assets/sussman.jpg",
+            imageUrl: "/assets/meetings/sussman.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "CSI 1121",
@@ -114,7 +114,7 @@
             date: "October 29 @ 6:00 PM - 8:00 PM",
             description:
                 "This Halloween, Professor Christopher Kauffman will teach you how to navigate the terminal and use powerful commands to hunt down and slay a rogue daemon wreaking havoc on the ACM's files. You'll learn terminal skills like navigating filesystems, tracking processes, and using kill commands. No coding experience needed—just your wits and love for adventure! Come for the code, stay for the frights, and leave with the power to tame the terminal!",
-            imageUrl: "/assets/kaufman.jpg",
+            imageUrl: "/assets/meetings/kaufman.jpg",
             githubLink: "https://github.com/The-ACM-UMD/shell-slayer",
             youtubeLink: "",
             location: "IRB 0324",
@@ -131,7 +131,7 @@
             date: "October 17 @ 6:00 PM - 7:00 PM",
             description:
                 "Join ACM for a guided tour of UMD's Robotics and Computer Vision labs! UMD researchers will showcase projects like robotic arms, underwater computer vision, flapping robots, beamsplitter cameras, and more. The tour will take place across Iribe, AV Williams, and the Neutral Buoyancy Research Facility. It's a fantastic opportunity to explore cutting-edge research on campus! Meet us on the Iribe Ground Floor.",
-            imageUrl: "/assets/labtour.jpg",
+            imageUrl: "/assets/meetings/labtour.jpg",
             githubLink: "",
             youtubeLink: "",
             location: "Iribe Ground Floor",
@@ -145,7 +145,7 @@
             date: "Tuesday, Oct 1",
             description:
                 "We held a workshop where we walked participants through automating the Wikipedia Game. The Wikipedia game was a simple competition to navigate from one Wikipedia article to another, using only links within Wikipedia articles. We used Python with Selenium and BeautifulSoup to explore the basics of different search algorithms and optimizations. At the end of the meeting, participants competed to find the shortest path between two articles, with prizes awarded for efficiency and the least clicks!",
-            imageUrl: "/assets/webscraping.jpg",
+            imageUrl: "/assets/meetings/webscraping.jpg",
             githubLink: "https://github.com/The-ACM-UMD/Webscraper-Workshop",
             youtubeLink: "",
             location: "Computer Science Instructional Center (CSI) 1121",
@@ -159,7 +159,7 @@
             date: "Tuesday, Sept 17th",
             description:
                 "The workshop on building a basic ChatGPT clone was held from 6 to 7 PM in Iribe Room 4105, led by Co-President Ishan Kar. Members explored the fundamentals of artificial intelligence and natural language processing, learning how to create interactive chatbots using pre-trained language models. The session encouraged hands-on participation, allowing attendees to code and experiment with their own prototypes. Everyone left with valuable skills and a working chatbot, making it an engaging and rewarding experience!",
-            imageUrl: "/assets/meeting1.jpg",
+            imageUrl: "/assets/meetings/meeting1.jpg",
             githubLink: "https://github.com/acm-umd/ChatBot/tree/main",
             youtubeLink: "",
             location: "Iribe Room 4105",

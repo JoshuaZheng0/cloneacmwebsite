@@ -5,64 +5,85 @@
   let officers = [
     {
       name: "Joshua Zheng",
-      position: "President/Web Developer",
-      imageUrl: "/assets/profilePhotos/1by1.jpg", // Placeholder image
+      position: "President",
+      imageUrl: "/assets/officers/1by1.jpg", // Placeholder image
       description:
         "Built and maintains ACM’s website (yes, this one!) while keeping it from combusting. Hid 7 Easter eggs—can you find them all, or will you rage quit? No Ctrl+Shift+I… the dev gods are watching.",
     },
     {
       name: "Pranav Kuppa",
       position: "Vice President",
-      imageUrl: "/assets/profilePhotos/pranav.jpg", // Placeholder image
+      imageUrl: "/assets/officers/pranav.jpg", // Placeholder image
       description:
         "Prenav leads outreach for ACM, connecting with professors, guest speakers, and companies to organize talks and workshops.",
     },
     {
       name: "Zephyriah Spaar",
       position: "Vice President",
-      imageUrl: "/assets/profilePhotos/zj.jpg", // Placeholder image
+      imageUrl: "/assets/officers/zj.jpg", // Placeholder image
       description:
         "Zephyriah focuses on creating opportunities for members to grow in the computing field.",
     },
     {
       name: "Arvin Adeli",
       position: "Vice President",
-      imageUrl: "/assets/profilePhotos/arvin.jpg", // Placeholder image
+      imageUrl: "/assets/officers/arvin.jpg", // Placeholder image
       description:
         " focused on supporting chapter initiatives, fostering collaboration, and contributing to the success of projects and events.",
     },
     {
       name: "Mihir Talati",
       position: "Officer",
-      imageUrl: "/assets/profilePhotos/mihir.jpg", // Placeholder image
+      imageUrl: "/assets/officers/mihir.jpg", // Placeholder image
       description:
         "Mihir Talati, dual-majoring in Physics and CS, is co-president of ACM with interests spanning quantum algorithms, high-energy physics, and research in Quantum Machine Learning and Particle Accelerator design.",
     },
     {
       name: "Sam Sussman",
       position: "Officer",
-      imageUrl: "/assets/profilePhotos/Screenshot 2024-09-24 021933.png", // Placeholder image
+      imageUrl: "/assets/officers/Screenshot 2024-09-24 021933.png", // Placeholder image
       description:
         "Sam helps manage ACM’s events, bringing new learning opportunities to students.",
     },
     {
       name: "Benjamin Li",
       position: "Outreach Officer",
-      imageUrl: "/assets/profilePhotos/ben.jfif", // Placeholder image
+      imageUrl: "/assets/officers/ben.jfif", // Placeholder image
       description:
         "Ben manages outreach and advertising for the club, expanding its reach and creating unique member opportunities.",
     },
     {
       name: "Matthew M",
       position: "Lead Mentor",
-      imageUrl: "/assets/profilePhotos/mathew.jpg", // Placeholder image
+      imageUrl: "/assets/officers/mathew.jpg", // Placeholder image
       description:
         "Mathew leads ACM’s graphics and social media, explores AI and its applications, and will head our mentorship program",
     },
     {
+      name: "Nana Metchurtchlishvili",
+      position: "Treasurer",
+      imageUrl: "/assets/officers/nana.jpg", // Placeholder image
+      description:
+        "Nana handles ACM’s money so the rest of us don’t accidentally spend it all on pizza. She manages the club’s budget, coordinates funding requests with the CS department, and ensures our finances stay organized and on track.",
+    },
+    {
+      name: "Mario",
+      position: "Advisor",
+      imageUrl: "/assets/officers/marios.png", // Placeholder image
+      description:
+        "Marios is focused on building a strong community of CS undergrads.",
+    },
+    {
+      name: "Trevor Kim",
+      position: "Web Developer",
+      imageUrl: "/assets/officers/trevor.jpg", // Placeholder image
+      description:
+        "Trevor loves learning about anything CS, physics, or math related.",
+    },
+    {
       name: "Larry Herman",
       position: "Advisor",
-      imageUrl: "/assets/profilePhotos/larry.jpg", // Placeholder image
+      imageUrl: "/assets/officers/larry.jpg", // Placeholder image
       description:
         "Larry is an instructor and advisor at UMD, guiding students towards excellence in computing.",
     },

@@ -3,6 +3,16 @@
 
     let alumni = [
         {
+            name: "Johannes Schneider",
+            graduationYear: 2022,
+            position: "Former President 2021-2022",
+            imageUrl: "/assets/alumni/johannes.jpeg",
+            description:
+                "Johannes is a software engineer at Optiver in Chicago, working on th backend automated trading risk and core systems.",
+            tags: ["AI", "Cybersecurity", "Leadership"],
+            currentPosition: "Software Engineer",
+        },
+        {
             name: "Rohan Awasthi",
             graduationYear: 2024,
             position: "Secretary",
@@ -11,16 +21,6 @@
                 "Rohan is a former Secretary for ACM who played a key role in organizing events and fostering community engagement within the club. He is now a Backend Software Engineer, specializing in building robust systems that integrate data and AI technologies. With a strong foundation in backend development and a keen interest in analytics, Rohan focuses on creating scalable solutions that leverage the power of artificial intelligence.",
             tags: ["Backend Developer", "Data and Analytics", "AI Integration"],
             currentPosition: "Software Engineer",
-        },
-        {
-            name: "Ishan Kar",
-            graduationYear: 2025,
-            position: "Former President 2024-2025",
-            imageUrl: "/assets/alumni/ishan_profile.png",
-            description:
-                "Ishan is passionate about technology and leadership, responsible for restarting the ACM chapter at UMD. He is currently a software engineer intern at Amazon.",
-            tags: ["Former President", "Software Engineering"],
-            currentPosition: "Software Engineer Intern at Amazon",
         },
         {
             name: "Azwa Bajwah",
